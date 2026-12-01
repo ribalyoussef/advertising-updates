@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-01",
+  "lead": {
+    "kicker": "Google Ads · Performance Max",
+    "title": "Vanaf 4 december staat afbeeldingsextractie standaard aan in nieuwe PMax-campagnes",
+    "summary": [
+      "Volgens een bericht van het Google Ads API-team (21 oktober) krijgt de instelling voor afbeeldingsextractie vanaf 4 december 2026 standaard de waarde 'opted in' bij nieuw aangemaakte Performance Max-campagnes. Google kan dan afbeeldingen van de website van de adverteerder ophalen en als asset gebruiken. De standaardwaarde geldt ook als Dynamic Image Extensions op accountniveau zijn uitgezet. Vóór de wijziging erfde een campagne zonder eigen keuze de accountinstelling.",
+      "Lopende campagnes behouden hun huidige configuratie. Wie het niet wil, moet per nieuwe campagne expliciet opteren voor 'opted out'. Dat kan volgens de berichten in de API, de interface en Google Ads Editor. Ik heb de Google-pagina zelf niet kunnen openen; de details komen uit de samenvatting van het API-bericht en vakmedia (PPC Land, Relevant Audience)."
+    ],
+    "why": "Merkveilige klanten (of klanten met strikte huisstijl en beeldrechten) moeten bij elke nieuwe PMax-campagne vanaf donderdag de instelling controleren. Bouw dit in de campagne-checklist en kijk ook naar scripts of tools die campagnes via de API aanmaken.",
+    "sources": [
+      {"name": "Google Ads Developer Blog", "url": "https://developers.google.com/ads/blog/posts/2026/10/upcoming-changes-to-image-extraction-in"},
+      {"name": "PPC Land", "url": "https://ppc.land/google-turns-on-pmax-image-extraction-by-default-from-december-4/"},
+      {"name": "Relevant Audience", "url": "https://www.relevantaudience.com/google-ads-en/google-ads-pmax-image-extraction-default-december/"}
+    ]
+  },
+  "sections": [
+    {"name": "Google Ads", "items": [
+      {"title": "Demand Gen: Display-opt-out verhuist van campagne- naar advertentiegroepniveau", "summary": "Vanaf de week van 1 december kan Display-targeting in Demand Gen niet meer op campagneniveau worden uitgezet; de keuze loopt per advertentiegroep via de kanaalinstellingen. Nieuwe campagnes staan op campagneniveau standaard aan. Campagnes die al op campagneniveau waren uitgezet, worden automatisch aangepast zodat hun weergave volgens Google niet verandert. Via de API geeft het oude veld een foutmelding.", "impact": "middel", "sources": [{"name": "Google Ads Developer Blog", "url": "https://developers.google.com/ads/blog/posts/2026/11/display-targeting-changes-in-demand-gen"}, {"name": "PPC Land", "url": "https://ppc.land/google-moves-demand-gen-display-opt-out-to-ad-groups-from-december-1/"}]}
+    ]}
+  ],
+  "briefs": [
+    {"title": "Google December 2026 Core Update 'vooraangekondigd' (alleen kop gezien, inhoud niet bevestigd; Google kondigt updates normaal pas bij de start aan)", "source": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-november-2026-core-update-42504.html"}
+  ],
+  "actions": [
+    "Controleer voor 4 december de afbeeldingsextractie-instelling in alle nieuwe PMax-campagnes die we deze week of in januari opzetten, en zet hem uit bij klanten met strikte beeldrichtlijnen.",
+    "Check bij Demand Gen-campagnes waar Display bewust was uitgezet of de instelling per advertentiegroep klopt.",
+    "Houd de Search Status Dashboard in de gaten voor een mogelijke core update in december."
+  ]
+}
