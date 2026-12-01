@@ -1,0 +1,16 @@
+name: Weekoverzicht naar Slack
+on:
+  schedule:
+    - cron: "0 14 * * 5"   # vrijdag 14:00 UTC (15:00/16:00 Amsterdam)
+  workflow_dispatch:
+jobs:
+  slack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verstuur weekoverzicht
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          export TZ=Europe/Amsterdam
+          python3 weekly.py --date "$(date +%F)"
