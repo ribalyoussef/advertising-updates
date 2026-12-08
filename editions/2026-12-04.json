@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-04",
+  "lead": {
+    "kicker": "LinkedIn · Regelgeving",
+    "title": "LinkedIn weigert vanaf 15 december EU-campagnes zonder politieke verklaring",
+    "summary": [
+      "Vanaf 15 december wijst LinkedIn campagnes op EU-doelgroepen af als er bij het aanmaken geen verklaring over politieke inhoud is ingevuld. Volgens PPC Land, dat de API-documentatie van 17 november aanhaalt, krijgen zulke campagnes een foutmelding (400) als ze via API- of partnertools worden aangemaakt. Politieke advertenties zelf blijven op LinkedIn verboden; het gaat om de verplichte verklaring onder de Europese TTPA-regels.",
+      "Op dezelfde datum sluit de overgangsperiode voor publisher lists, die bij het aanmaken op LinkedIn Audience Network of CTV moeten worden gezet. Verder rapporteert de API boost-uitgaven voortaan in lokale valuta, worden gehashte telefoonnummers geaccepteerd voor conversiematching en vervalt API-versie 202601 op 15 januari 2027."
+    ],
+    "why": "Controleer vóór 15 december of onze tools en eventuele bulk- of automatiseringsscripts voor LinkedIn de politieke verklaring meesturen. Anders mislukken nieuwe campagnes voor Nederlandse klanten zonder duidelijke melding in de interface. Vraag dit na bij de leverancier van rapportage- en beheertools.",
+    "sources": [
+      {"name": "PPC Land", "url": "https://ppc.land/linkedin-will-block-eu-campaigns-without-a-political-declaration-from-dec-15/"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Shopping-advertenties in Italië vanaf 16 december tijdelijk weg; EER-update in januari",
+          "summary": "Google meldde adverteerders op 3 december dat Shopping-advertenties voor gebruikers in Italië uiterlijk 16 december tijdelijk verdwijnen uit Search, afbeeldingen en Lens, vanwege een verzoek om een voorlopige voorziening. Nederland is niet geraakt, maar Google plant in januari 2027 een vernieuwde Shopping-ervaring in de hele EER. Volgens niet door Google bevestigde berichten krijgt een vergelijkingsdienst vanaf 7 december de regie over de carrousel.",
+          "impact": "middel",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/brussels-says-meta-failed-on-scam-ads-as-google-pulls-shopping-ads-from-italy/"}]
+        }
+      ]
+    },
+    {
+      "name": "Meta",
+      "items": [
+        {
+          "title": "Europese Commissie: Meta schendt DSA met nep-advertenties",
+          "summary": "De Commissie concludeerde op 3 december voorlopig dat Meta onvoldoende optreedt tegen advertenties die gezichten van bekende Nederlanders en anderen misbruiken. Meta mag reageren; zonder oplossing dreigt een boete tot 6% van de wereldwijde omzet. Verwacht strengere advertentiecontrole, en daarmee mogelijk vaker afkeuringen of verificatieverzoeken.",
+          "impact": "middel",
+          "sources": [
+            {"name": "Emerce", "url": "https://www.emerce.nl/nieuws/europa-meta-laks-jegens-misleidende-reclames"},
+            {"name": "PPC Land", "url": "https://ppc.land/brussels-says-meta-failed-on-scam-ads-as-google-pulls-shopping-ads-from-italy/"}
+          ]
+        },
+        {
+          "title": "App-campagnes kunnen optimaliseren op 28 dagen aankoopwaarde",
+          "summary": "Sinds 2 december kan waardeoptimalisatie voor Android-appcampagnes kijken naar 28 dagen in-app-uitgaven in plaats van 7. Meta meldt in een test ruim 4,7% hogere ROAS op 28 dagen; iOS is nog in test. Meta adviseert minstens vier weken te testen.",
+          "impact": "laag",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/meta-lets-android-app-ads-chase-four-weeks-of-in-app-spending-not-one/"}]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "Google kondigt december-core-update vooraf aan",
+          "summary": "De November 2026 core update liep van 10 tot en met 24 november. Daarna kondigde Google voor het eerst een update vooraf aan: ergens in december, gericht op complexe zoekvragen en gepersonaliseerde resultaten. Verwacht opnieuw schommelingen in organisch verkeer midden in de decemberpiek.",
+          "impact": "middel",
+          "sources": [{"name": "Common Thread", "url": "https://commonthreadco.com/blogs/coachs-corner/google-just-finished-one-core-update-and-preannounced-another-what-ecommerce-brands-must-do-right-now"}]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "ChatGPT Ads in Black Week nog niet rendabel voor retailers", "source": "Emerce", "url": "https://www.emerce.nl/nieuws/chatgpt-ads-black-week-nog-rendabel"},
+    {"title": "Onderzoek naar AI-citaties: 54% van geciteerde domeinen staat ook in Google top 10", "source": "Emerce", "url": "https://www.emerce.nl/nieuws/onderzoek-aicitaties-54-geciteerde-domeinen-staat-google-top-10"},
+    {"title": "Unilever werkt met 500.000 creators en zet AI in voor productie", "source": "Emerce", "url": "https://www.emerce.nl/nieuws/unilever-500000-creators-airendement-productie"},
+    {"title": "Microsoft Advertising zet na een maand het oude homepage-ontwerp terug", "source": "PPC News Feed", "url": "https://ppcnewsfeed.com/ppc-news/2026-12/microsoft-advertising-brings-back-previous-homepage/"}
+  ],
+  "actions": [
+    "Check vóór 15 december of onze LinkedIn-tools en scripts de politieke verklaring meesturen voor EU-campagnes.",
+    "Afbeeldingsextractie staat sinds vandaag standaard aan in nieuwe PMax-campagnes: controleer dit bij elke nieuwe campagne.",
+    "Houd organisch verkeer en brand-zoekvolume in de gaten: de december-core-update kan elk moment starten.",
+    "Reken bij Meta-klanten in gevoelige branches op strengere advertentiecontrole na de DSA-bevinding."
+  ]
+}

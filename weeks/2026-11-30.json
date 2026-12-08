@@ -1,0 +1,140 @@
+{
+  "date": "2026-11-30",
+  "lead": {
+    "kicker": "Meta · Plaatsingen",
+    "title": "Week 48: Meta haalt handmatige plaatsingskeuze weg, midden in de Black Friday-week",
+    "summary": [
+      "Het grootste verhaal van de week: Meta verwijdert gefaseerd de handmatige plaatsingskeuze op adsetniveau bij campagnes met de doelen Sales, Leads en App promotion. Bij Awareness en Traffic blijft die keuze bestaan. Meta gaf daarna bijgewerkte richtlijnen voor wie toch controle wil houden over waar advertenties verschijnen. De geplande nieuwe advertentievoorwaarden staan nog steeds in de pauze.",
+      "Verder stond de week in het teken van Black Friday. Meta-kosten liepen op, waardoor sturen op kosten per aankoop en ROAS belangrijker werd dan op CPM. Google rondde op 24 november de November-core-update af en kondigde direct een nieuwe update voor december aan. Ook paste Google de uitleg over de Smart Bidding-leerstatus aan: die duurt maximaal zeven dagen."
+    ],
+    "why": "Loop deze week per klant de Meta-plaatsingen na bij Sales- en Leads-campagnes en leg vast wat er sinds de wijziging is veranderd in bereik en kosten. Evalueer Black Friday op kosten per aankoop en ROAS, niet op CPM, en wacht met grote biedwijzigingen tot de piek uit de data is.",
+    "sources": [
+      {"name": "Social Media Today", "url": "https://www.socialmediatoday.com/news/meta-offers-updated-ad-placement-control-guidance/832791/"},
+      {"name": "Adsuploader", "url": "https://adsuploader.com/blog/meta-ads-updates"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Smart Bidding-leerstatus duurt maximaal zeven dagen",
+          "summary": "Google werkte zijn uitleg over de leerperiode bij: 'Learning' duurt hooguit zeven dagen. Gebruik het dus niet meer als reden om een campagne lang met rust te laten. Google blijft adviseren niet meerdere doelwijzigingen binnen één conversiecyclus te doen.",
+          "impact": "hoog",
+          "sources": [{"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-updates-smart-bidding-doc-42345.html"}]
+        },
+        {
+          "title": "Channel Prioritization en Budget Allocation wereldwijd uitgerold",
+          "summary": "Nieuwe kanaalcontroles voor Search, Shopping, Performance Max en Demand Gen komen breed beschikbaar. In de PMax-setup staan Channel Prioritization en Promo Mode nu onder Budget.",
+          "impact": "middel",
+          "sources": [
+            {"name": "Ignite Visibility", "url": "https://ignitevisibility.com/digital-marketing-news/"},
+            {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/recap-11-18-2026-42565.html"}
+          ]
+        },
+        {
+          "title": "Merchant Center: tijdelijke aanbieding hooguit 30 dagen",
+          "summary": "Een helpnotitie zegt dat een actieprijs niet langer dan 30 dagen zou moeten lopen om als tijdelijke korting te tellen. Shopping-advertenties kunnen daarnaast afgeronde verkoopaantallen tonen, zoals '100+ verkocht'.",
+          "impact": "middel",
+          "sources": [{"name": "JXT Group", "url": "https://www.jxtgroup.com/this-week-google-meta-ads-nov-23-2026/"}]
+        },
+        {
+          "title": "Elke Google-tag wordt een Tag Manager-container",
+          "summary": "Volgens de release notes van Tag Manager wordt elke Google-tag een container; de eerste upgrades staan voor januari 2027. Plan een check van de tagopzet bij klanten.",
+          "impact": "middel",
+          "sources": [{"name": "JXT Group", "url": "https://www.jxtgroup.com/this-week-google-meta-ads-nov-23-2026/"}]
+        },
+        {
+          "title": "PMax: 'Sourced videos' staat standaard aan",
+          "summary": "Per PMax-campagne is er een schakelaar 'Sourced videos' die standaard aan staat. Controleer of dat past bij klanten die strak op merkcontrole zitten.",
+          "impact": "middel",
+          "sources": [{"name": "Common Thread", "url": "https://commonthreadco.com/blogs/coachs-corner/google-ads-changes-2026"}]
+        }
+      ]
+    },
+    {
+      "name": "Meta",
+      "items": [
+        {
+          "title": "Black Friday-week: kosten liepen op",
+          "summary": "De concurrentie in de veiling drukte de kosten omhoog. Stuur en evalueer op kosten per aankoop en ROAS, en vermijd grote wijzigingen tijdens en direct na de piek.",
+          "impact": "hoog",
+          "sources": [{"name": "Adsuploader", "url": "https://adsuploader.com/blog/meta-ads-updates"}]
+        },
+        {
+          "title": "First Impression Ads in test, Ads Super Burst gefaseerd beschikbaar",
+          "summary": "Volgens changelogs van derden test Meta een premium plek bovenaan de Facebook-feed. Ads Super Burst komt gefaseerd beschikbaar; beschikbaarheid in Nederland is niet bevestigd.",
+          "impact": "laag",
+          "sources": [{"name": "Adsuploader", "url": "https://adsuploader.com/blog/meta-ads-updates"}]
+        }
+      ]
+    },
+    {
+      "name": "TikTok, LinkedIn & overig social",
+      "items": [
+        {
+          "title": "LinkedIn: vanaf 15 december verplichte politieke verklaring voor EU-campagnes",
+          "summary": "Op 28 november meldde PPC Land dat LinkedIn EU-campagnes zonder politieke verklaring vanaf 15 december afwijst wanneer ze via API- of partnertools worden aangemaakt. Zie de editie van 4 december.",
+          "impact": "hoog",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/linkedin-will-block-eu-campaigns-without-a-political-declaration-from-dec-15/"}]
+        },
+        {
+          "title": "Pinterest-advertentieruimte via Microsoft Advertising",
+          "summary": "Adverteerders kunnen bestaande Microsoft-campagnes uitbreiden naar de homefeed en zoekresultaten van Pinterest. Voorlopig alleen in Noord-Amerika, Australië en Nieuw-Zeeland.",
+          "impact": "laag",
+          "sources": [{"name": "Social Media Today", "url": "https://www.socialmediatoday.com/news/pinterest-announces-partnership-with-microsoft-ads/875553/"}]
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Advertising",
+      "items": [
+        {
+          "title": "Biedupgrade loopt al sinds de zomer",
+          "summary": "Microsofts Ads Liaison verduidelijkte dat de nieuwe biedmodellen geen vaste startdatum hebben en al sinds de zomer worden uitgerold. Volg uitgaven en doelbereik bij automatisch bieden.",
+          "impact": "middel",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/microsoft-says-its-bidding-upgrade-started-in-summer-not-november-18/"}]
+        }
+      ]
+    },
+    {
+      "name": "Privacy & regelgeving",
+      "items": [
+        {
+          "title": "AP: cookies weigeren moet even makkelijk zijn als accepteren",
+          "summary": "De Autoriteit Persoonsgegevens stelt dat een direct zichtbare weigerknop naast de acceptatieknop moet staan. In Brussel blijft volgens de Digital Omnibus-plannen toestemming nodig voor advertentie- en retargetingcookies.",
+          "impact": "middel",
+          "sources": [
+            {"name": "Gibson Dunn", "url": "https://www.gibsondunn.com/gibson-dunn-europe-data-protection-november-2026/"},
+            {"name": "PPC Land", "url": "https://ppc.land/eu-council-draft-cuts-cookie-consent-re-ask-wait-to-four-months/"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "November-core-update klaar, december-update aangekondigd",
+          "summary": "De November 2026 core update liep van 10 tot en met 24 november. Google kondigde daarna vooraf een update voor december aan, gericht op complexe zoekvragen en gepersonaliseerde resultaten.",
+          "impact": "middel",
+          "sources": [{"name": "Common Thread", "url": "https://commonthreadco.com/blogs/coachs-corner/google-just-finished-one-core-update-and-preannounced-another-what-ecommerce-brands-must-do-right-now"}]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "TikTok Search Ads krijgt Impression Share en keyword packs", "source": "Relevant Audience", "url": "https://www.relevantaudience.com/tiktok-ads/tiktok-q4-2026-product-preview-gmv-max-pro-search-impression-share/"},
+    {"title": "Mediabureaus besparen uren met AI-koppeling voor campagnedata", "source": "Emerce", "url": "https://www.emerce.nl/nieuws/mediabureaus-besparen-uren-aikoppeling-campagnedata"},
+    {"title": "Adverteren in ChatGPT is in Nederland live; Emerce Academy start training", "source": "Emerce", "url": "https://www.emerce.nl/nieuws/emerce-academy-start-training-chatgpt-ads"},
+    {"title": "Onderzoek: 115 van 165 cookiebanners op EU-sites gebruiken dark patterns", "source": "The Register", "url": "https://theregister.com/legal/2026/11/17/website-owners-thumb-their-noses-at-eu-privacy-rules-researcher-finds/5310265"}
+  ],
+  "actions": [
+    "Loop de Meta-plaatsingen na bij Sales- en Leads-campagnes en leg de verschillen sinds de wijziging vast.",
+    "Evalueer Black Friday per klant op kosten per aankoop en ROAS; voer grote biedwijzigingen pas door als de piek uit de data is.",
+    "Check vóór 15 december of LinkedIn-tools de politieke verklaring meesturen voor EU-campagnes.",
+    "Controleer bij webshopklanten of actieprijzen in de feed niet langer dan 30 dagen lopen.",
+    "Haal 'Learning' als blokkade uit onze Smart Bidding-checklist (maximaal zeven dagen).",
+    "Plan voor januari 2027 een check van de Google-tag/Tag Manager-opzet bij klanten."
+  ]
+}

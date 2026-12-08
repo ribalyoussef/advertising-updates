@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-07",
+  "lead": {
+    "kicker": "Google Ads · Search & AI",
+    "title": "Exact en phrase match kunnen nu advertenties tonen in AI Mode en AI Overviews",
+    "summary": [
+      "Google heeft de helpdocumentatie aangepast: zoekwoorden met exact en phrase match komen in aanmerking voor advertenties in AI Overviews en AI Mode bij zoekopdrachten met directe commerciële intentie. Broad match, Performance Max of AI Max zijn daarvoor niet nodig. Dit volgt op de uitbreiding van AI Mode-advertenties naar meer landen eind oktober.",
+      "De bronnen zijn vakmedia die de helptekst citeren; de officiële pagina hebben we niet geopend."
+    ],
+    "why": "Deze week: controleer per search-account of bestaande exact- en phrase-zoekwoorden meelopen in AI-oppervlakken, bekijk de zoektermenrapporten op afwijkende zoekvormen en stem met klanten af of dit past bij hun merk- en kostendoelen.",
+    "sources": [
+      {
+        "name": "PPC News Feed",
+        "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-expands-exact-phrase-match-eligibility-ai/"
+      },
+      {
+        "name": "Search Engine Roundtable",
+        "url": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Afbeeldingsextractie staat sinds 4 december standaard aan in nieuwe PMax-campagnes",
+          "summary": "Google mag afbeeldingen van de website als asset gebruiken, tenzij je per nieuwe campagne opt-out kiest. Lopende campagnes behouden hun instelling.",
+          "impact": "hoog",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/google-turns-on-pmax-image-extraction-by-default-from-december-4/"
+            }
+          ]
+        },
+        {
+          "title": "Demand Gen: Display-opt-out verhuist naar advertentiegroepniveau",
+          "summary": "Vanaf de week van 1 december loopt de Display-keuze per advertentiegroep; bestaande campagnes zijn automatisch aangepast.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/google-moves-demand-gen-display-opt-out-to-ad-groups-from-december-1/"
+            }
+          ]
+        },
+        {
+          "title": "Featured actions: contactbanner na een Search-advertentie",
+          "summary": "Standaard aan voor campagnes met een biedbare communicatie-conversie; afmelden kan in de accountinstellingen.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "PPC News Feed",
+              "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-introduces-featured-actions/"
+            }
+          ]
+        },
+        {
+          "title": "Shopping-advertenties in Italië vanaf 16 december tijdelijk weg",
+          "summary": "Vanwege een voorlopige voorziening; Nederland niet geraakt. Een vernieuwde EER-ervaring staat gepland voor januari 2027, maar details over de carrousel zijn niet door Google bevestigd.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-shopping-ads-italy-removal-42672.html"
+            }
+          ]
+        },
+        {
+          "title": "Google Partners controleert of leden echte bureaus zijn",
+          "summary": "Wie niet voldoet kan binnen 30 dagen bezwaar maken; campagnes en facturatie blijven ongemoeid.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "PPC News Feed",
+              "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-partners-starts-verifying-that-members-are-real-agencies/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Meta",
+      "items": [
+        {
+          "title": "Europese Commissie: Meta schendt voorlopig de DSA met nep-advertenties",
+          "summary": "Boete tot 6% van de omzet dreigt; strengere advertentiecontrole is te verwachten.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Emerce",
+              "url": "https://www.emerce.nl/nieuws/europa-meta-laks-jegens-misleidende-reclames"
+            }
+          ]
+        },
+        {
+          "title": "App-campagnes kunnen optimaliseren op 28 dagen aankoopwaarde",
+          "summary": "Android sinds 2 december; iOS nog in test.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/meta-lets-android-app-ads-chase-four-weeks-of-in-app-spending-not-one/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TikTok, LinkedIn & overig social",
+      "items": [
+        {
+          "title": "LinkedIn weigert vanaf 15 december EU-campagnes zonder politieke verklaring",
+          "summary": "Geldt bij aanmaak via API- en partnertools; API-versie 202601 vervalt op 15 januari 2027.",
+          "impact": "hoog",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/linkedin-will-block-eu-campaigns-without-a-political-declaration-from-dec-15/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Advertising",
+      "items": [
+        {
+          "title": "Ongebruikte RSA-koppen kunnen als sitelinks verschijnen; geen max-CPC bij conversiebieden",
+          "summary": "Een nieuwe uitsplitsing in het assetrapport toont de resultaten.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/microsofts-spare-ad-headlines-find-a-second-job-as-sitelinks/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "Google kondigt december-core-update vooraf aan",
+          "summary": "Verwacht schommelingen in organisch verkeer in de decemberpiek. Alleen vakmedia-bron; Google-bevestiging niet gezien.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Common Thread",
+              "url": "https://commonthreadco.com/blogs/coachs-corner/google-just-finished-one-core-update-and-preannounced-another-what-ecommerce-brands-must-do-right-now"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Privacy & regelgeving",
+      "items": [
+        {
+          "title": "Google Ads gebruikt vanaf 1 februari 2027 Analytics-IP-adressen in de EER",
+          "summary": "Voor meting en personalisatie; invoering is verschoven van 3 augustus 2026.",
+          "impact": "hoog",
+          "sources": [
+            {
+              "name": "PPC News Feed",
+              "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-use-analytics-ip-addresses-eea-2027/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dit komt eraan",
+      "items": [
+        {
+          "title": "EU-Shopping: bredere tests met één winnende vergelijkingssite verwacht",
+          "summary": "Volgens een bericht van Google aan vergelijkingsdiensten werden bredere tests van de nieuwe EER-carrousel verwacht vanaf de week van 7 december. Google heeft dit niet publiek bevestigd. Bedieningsopties in Google Ads volgen begin januari 2027.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/one-comparison-site-wins-the-whole-carousel-in-googles-europe-shopping-test/"
+            }
+          ]
+        },
+        {
+          "title": "15 december: LinkedIn weigert EU-campagnes zonder politieke verklaring",
+          "summary": "Net na deze week, op 15 december, wijst LinkedIn EU-gerichte campagnes af zonder verklaring over politieke inhoud. Zorg dat die vóór dat moment is ingesteld.",
+          "impact": "hoog",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/linkedin-will-block-eu-campaigns-without-a-political-declaration-from-dec-15/"
+            }
+          ]
+        },
+        {
+          "title": "16 december: Shopping-advertenties in Italië tijdelijk weg",
+          "summary": "Uiterlijk 16 december verdwijnen Shopping-advertenties voor gebruikers in Italië tijdelijk uit Search, afbeeldingen en Lens. Nederland is niet geraakt; het is wel een voorproef van de EER-wijziging in januari.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/brussels-says-meta-failed-on-scam-ads-as-google-pulls-shopping-ads-from-italy/"
+            }
+          ]
+        },
+        {
+          "title": "December-core-update: nog geen startdatum",
+          "summary": "Google zegt dat de update ergens in december komt, dat de start op de dag zelf wordt gemeld en dat het 'niet imminent' is. Een SEO-specialist schat dat die niet vóór ongeveer 15 december begint; dat is een inschatting, geen toezegging van Google. Houd het Search Status Dashboard in de gaten.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "Relevant Audience",
+              "url": "https://www.relevantaudience.com/seo/google-december-2026-core-update-preannounced/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "title": "ChatGPT Ads in Black Week nog niet rendabel voor retailers",
+      "source": "Emerce",
+      "url": "https://www.emerce.nl/nieuws/chatgpt-ads-black-week-nog-rendabel"
+    },
+    {
+      "title": "TikTok Shop meldt 84% meer Black Friday-omzet in de VS, zonder totaalbedrag",
+      "source": "PPC Land",
+      "url": "https://ppc.land/tiktok-shop-says-us-black-friday-sales-rose-84-but-gives-no-total/"
+    },
+    {
+      "title": "YouTube Masthead op tv krijgt Content Shelf met 2 tot 5 extra video's",
+      "source": "PPC Land",
+      "url": "https://ppc.land/youtubes-top-tv-ad-slot-now-fits-up-to-six-videos-for-the-price-of-one/"
+    },
+    {
+      "title": "Amazon DVA+ past Brand+ en Performance+ automatisch toe",
+      "source": "PPC Land",
+      "url": "https://ppc.land/amazons-dva-now-applies-its-brand-and-performance-tactics-on-its-own/"
+    }
+  ],
+  "actions": [
+    "Voor 15 december: controleer of LinkedIn-tools de politieke verklaring voor EU-campagnes meesturen.",
+    "Check exact/phrase-zoekwoorden in AI Mode en AI Overviews en monitor de zoektermen.",
+    "Controleer afbeeldingsextractie bij elke nieuwe PMax-campagne en zet uit bij strikte huisstijlen.",
+    "Houd organisch verkeer in de gaten vanwege de december-core-update.",
+    "Plan een review van privacyteksten en consentbanners rond Analytics-IP-adressen vóór 1 februari 2027.",
+    "Controleer onze Google Partner-status en de impact van de Italiaanse Shopping-pauze bij relevante klanten."
+  ]
+}

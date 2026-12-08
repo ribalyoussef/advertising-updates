@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-07",
+ "lead": {
+  "kicker": "Google Ads · Meting",
+  "title": "Google laat Ask Advisor 'binnenkort' kapotte conversietags opsporen en herstellen",
+  "summary": [
+   "Volgens een bericht van Google (via PPC News Feed, 7 december) komt Ask Advisor in Google Ads 'binnenkort' met een functie die kapotte conversiemeting opspoort. Het scant de webshop, legt testgegevens van een checkout vast en past tags aan nadat de adverteerder dat goedkeurt. Genoemd worden ook latere uitbreidingen, zoals budgetten en locaties aanpassen en PMax- en Demand Gen-campagnes bouwen vanuit een prompt.",
+   "Er is geen releasedatum, markt of beschikbaarheid genoemd. De bron is een doorverwijzing naar een LinkedIn-bericht van Google dat we niet zelf hebben geopend. Microsoft deed eerder deze maand iets vergelijkbaars in Copilot (zie hieronder)."
+  ],
+  "why": "Meting die stilletjes stukloopt is een van de duurste fouten in campagnes. Zet het in de wekelijkse accountcheck om conversietracking te controleren, en laat aanbevelingen van een AI-assistent nooit automatisch doorvoeren zonder zelf te kijken naar de tagwijziging.",
+  "sources": [
+   {
+    "name": "PPC News Feed",
+    "url": "https://ppcnewsfeed.com/ppc-news/2026-12/ask-advisor-in-google-ads-to-spot-and-fix-broken-tags/"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "name": "Google Ads",
+   "items": [
+    {
+     "title": "Tag Diagnostics waarschuwt voor onvolledige Google tag gateway-opzet",
+     "summary": "Google Ads toont twee nieuwe diagnoses voor adverteerders met de Google tag gateway: een melding als niet alle pagina's de tags via het eigen domein laden (conversieverlies), en een melding als geolocatiegegevens ontbreken (onnauwkeurige locatierapportage). Het komt uit een bijgewerkte helppagina die door een derde is opgemerkt; de helppagina zelf hebben we niet geopend.",
+     "impact": "middel",
+     "sources": [
+      {
+       "name": "PPC News Feed",
+       "url": "https://ppcnewsfeed.com/ppc-news/2026-12/tag-diagnostics-flags-incomplete-google-tag-gateway-setups/"
+      }
+     ]
+    },
+    {
+     "title": "Test: korte productbeschrijving onder Shopping-advertenties in AI Mode",
+     "summary": "Op 1 december zagen waarnemers bij sommige retailers een korte kenmerkenregel onder gesponsorde Shopping-kaarten onderaan AI Mode-antwoorden. Het is een losse waarneming van een test; Google heeft niet gereageerd en meldt niet of de tekst uit de feed komt of door AI wordt geschreven.",
+     "impact": "laag",
+     "sources": [
+      {
+       "name": "PPC Land",
+       "url": "https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Microsoft Advertising",
+   "items": [
+    {
+     "title": "Copilot diagnoseert problemen met conversietracking",
+     "summary": "Is de UET-tag niet geverifieerd of komen er 7 dagen geen conversies binnen, dan toont Microsoft Advertising een 'Investigate'-optie waarmee Copilot diagnoses draait en oorzaken van prestatieverschuivingen uitlegt. Gegevens komen alleen uit wat de ingelogde gebruiker al mag zien. Rolloutdatum en markten zijn niet genoemd; de details volgen de samenvatting van PPC News Feed.",
+     "impact": "laag",
+     "sources": [
+      {
+       "name": "PPC News Feed",
+       "url": "https://ppcnewsfeed.com/ppc-news/2026-12/microsoft-copilot-diagnoses-conversion-tracking-issues/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nederland",
+   "items": [
+    {
+     "title": "Dutch Search Awards: Fingerspitz grootste winnaar, Doublesmart wint Grote Prijs",
+     "summary": "Tijdens de elfde editie van de Dutch Search Awards werden de winnaars bekendgemaakt. Alleen de kop is gezien; details over categorieën zijn niet gecontroleerd.",
+     "impact": "laag",
+     "sources": [
+      {
+       "name": "Emerce",
+       "url": "https://www.emerce.nl/wire/fingerspitz-grootste-winnaar-doublesmart-wint-grote-prijs-elfde-editie-dutch-search-awards"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  {
+   "title": "Google overweegt derden rechtstreeks YouTube-advertenties te laten kopen, buiten DV360 om (niet bevestigd; mogelijk vooral YouTube TV)",
+   "source": "AdExchanger",
+   "url": "https://www.adexchanger.com/daily-news-roundup/monday-07122026/"
+  },
+  {
+   "title": "ChatGPT Ads zouden op $3 miljard jaarlijks tempo zitten, geëxtrapoleerd uit één dag (Cyber Monday)",
+   "source": "AdExchanger",
+   "url": "https://www.adexchanger.com/daily-news-roundup/monday-07122026/"
+  },
+  {
+   "title": "Google test AI Mode-advertenties met citatiekaarten",
+   "source": "PPC News Feed",
+   "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-tests-ai-mode-ads-with-citation-cards/"
+  },
+  {
+   "title": "Google Ads stelt nu kolommen voor in tabellen",
+   "source": "PPC News Feed",
+   "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-now-suggests-columns-in-tables/"
+  },
+  {
+   "title": "Nederlandse koper neemt adtech-tak van ProSiebenSat.1 over",
+   "source": "Emerce",
+   "url": "https://www.emerce.nl/nieuws/nederlander-koopt-adtechtak-prosiebensat1"
+  }
+ ],
+ "actions": [
+  "Voeg een check op conversietracking (tags, UET, tag gateway-diagnostics) toe aan de wekelijkse accountcheck.",
+  "Voor 15 december: controleer of LinkedIn-tools de politieke verklaring voor EU-campagnes meesturen.",
+  "Controleer bij Shopping-klanten met Italiaanse verkoop de gevolgen van de pauze vanaf 16 december."
+ ]
+}

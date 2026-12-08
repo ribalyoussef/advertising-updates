@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-06",
+  "lead": {
+    "kicker": "Google Ads · Search & AI",
+    "title": "Google bevestigt: exact en phrase match kunnen advertenties tonen in AI Mode en AI Overviews",
+    "summary": [
+      "Google heeft de helpdocumentatie aangepast: zoekwoorden met exact en phrase match komen in aanmerking voor advertenties in AI Overviews en AI Mode, zodra een zoekopdracht directe commerciële intentie uitdrukt. Volgens PPC News Feed werd dit in september al gesignaleerd als kleine test. De update volgt op de uitbreiding van advertenties in AI Mode naar meer landen op 28 oktober.",
+      "Broad match, Performance Max of AI Max zijn hiervoor niet nodig. Voor bredere, verkennende vragen worden exact en phrase match niet ingezet. De bronnen zijn vakmedia die de helptekst citeren; de officiële helppagina zelf hebben we niet geopend."
+    ],
+    "why": "Controleer in Google Ads of bestaande exact- en phrase-zoekwoorden nu in AI-oppervlakken meelopen en bekijk de zoektermenrapporten van de komende weken op nieuwe, afwijkende zoekvormen. Stem met klanten af of dit past bij hun merk- en kostendoelen.",
+    "sources": [
+      {"name": "PPC News Feed", "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-expands-exact-phrase-match-eligibility-ai/"},
+      {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Featured actions: contactbanner op je site na een Search-advertentie",
+          "summary": "Gebruikers die via een Search-advertentie in de Google-app op je site komen, zien bovenaan een banner met acties als Bellen, WhatsApp of Demo aanvragen. Het staat standaard aan voor campagnes met een biedbare communicatie-conversie en zonder website-belmeting via de Google-tag. Je kunt je afmelden in de accountinstellingen.",
+          "impact": "middel",
+          "sources": [{"name": "PPC News Feed", "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-introduces-featured-actions/"}]
+        },
+        {
+          "title": "Google Partners controleert of leden echte bureaus zijn",
+          "summary": "Google voert een verificatie in voor Partners-leden die Google Ads-accounts voor externe klanten beheren. Wie niet voldoet, krijgt bericht en kan binnen 30 dagen bezwaar maken, onder meer met manager-account-ID en portfolio. Campagnes en facturatie blijven ongemoeid.",
+          "impact": "middel",
+          "sources": [{"name": "PPC News Feed", "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-partners-starts-verifying-that-members-are-real-agencies/"}]
+        },
+        {
+          "title": "EU-Shopping: één vergelijkingssite kan de hele carrousel winnen",
+          "summary": "Volgens een bericht van Google aan vergelijkingsdiensten van 3 december strijden die in de EER om de volledige Shopping-carrousel, met de winnaar op de eerste plek. Standaard is er een gedeelde carrousel met één gereserveerde plek; bedieningsopties in Google Ads volgen begin januari 2027. Bredere tests werden verwacht vanaf de week van 7 december. Google heeft dit niet publiek bevestigd.",
+          "impact": "middel",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/one-comparison-site-wins-the-whole-carousel-in-googles-europe-shopping-test/"}]
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Advertising",
+      "items": [
+        {
+          "title": "Ongebruikte RSA-koppen kunnen als sitelinks verschijnen; geen max-CPC bij conversiebieden",
+          "summary": "Microsoft kan RSA-koppen die niet in de advertentie meelopen als sitelinks tonen (gepinde koppen niet); een nieuwe uitsplitsing in het assetrapport laat de resultaten zien. Daarnaast raadt Microsoft aan geen maximale CPC te combineren met Maximize Conversions of Conversion Value, omdat die het CPA- of ROAS-doel overstemt. Pas doelen aan in stappen van 15%.",
+          "impact": "laag",
+          "sources": [
+            {"name": "PPC Land", "url": "https://ppc.land/microsofts-spare-ad-headlines-find-a-second-job-as-sitelinks/"},
+            {"name": "PPC News Feed", "url": "https://ppcnewsfeed.com/ppc-news/2026-12/microsoft-advises-against-max-cpc-caps-with-conversion-based-bidding/"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TikTok, LinkedIn & overig social",
+      "items": [
+        {
+          "title": "YouTube Masthead op tv krijgt Content Shelf met 2 tot 5 extra video's",
+          "summary": "Volgens de Google-helppagina kan een Masthead op tv-schermen een shelf met 2 tot 5 ondersteunende video's tonen zonder extra kosten. Bij CPM telt alleen de hoofdvideo als betaalde vertoning; keurt één shelf-video niet goed, dan stopt de hele Masthead. Kanaalafbeelding en aangepaste autoplay vervallen voor nieuwe Mastheads.",
+          "impact": "laag",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/youtubes-top-tv-ad-slot-now-fits-up-to-six-videos-for-the-price-of-one/"}]
+        }
+      ]
+    },
+    {
+      "name": "Privacy & regelgeving",
+      "items": [
+        {
+          "title": "Google Ads gaat vanaf 1 februari 2027 Analytics-IP-adressen gebruiken in de EER",
+          "summary": "IP-adressen van gekoppelde Analytics-properties worden dan ook in de EER, het VK en Zwitserland gebruikt voor advertentiemeting en personalisatie, nu alleen voor geolocatie. De invoering is verschoven van 3 augustus 2026 naar 1 februari 2027.",
+          "impact": "hoog",
+          "sources": [{"name": "PPC News Feed", "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-use-analytics-ip-addresses-eea-2027/"}]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Search Console toont nu AI-kliks, met querygroepen en vertoningsaandeel (details niet bij Google bevestigd)", "source": "Search Engine Roundtable", "url": "https://www.seroundtable.com/video-12-04-2026-42677.html"},
+    {"title": "TikTok Shop meldt 84% meer Black Friday-omzet in de VS, zonder totaalbedrag", "source": "PPC Land", "url": "https://ppc.land/tiktok-shop-says-us-black-friday-sales-rose-84-but-gives-no-total/"},
+    {"title": "Meta aangeklaagd wegens vermeende inbreuk op click-fraudepatenten", "source": "PPC Land", "url": "https://ppc.land/meta-sued-over-click-fraud-patents-as-coca-cola-faces-a-suit-over-texts/"},
+    {"title": "Amazon DVA+ past Brand+ en Performance+ automatisch toe", "source": "PPC Land", "url": "https://ppc.land/amazons-dva-now-applies-its-brand-and-performance-tactics-on-its-own/"}
+  ],
+  "actions": [
+    "Voor 15 december: controleer of LinkedIn-tools de politieke verklaring voor EU-campagnes meesturen (uit de editie van 4 december).",
+    "Bekijk bij search-klanten of exact/phrase-zoekwoorden in AI Mode en AI Overviews meelopen en monitor de zoektermen.",
+    "Check featured actions per account en besluit of de banner aan moet blijven.",
+    "Plan een review van privacyteksten en consentbanners rond Analytics-IP-adressen vóór 1 februari 2027.",
+    "Controleer of ons bureau-account en onze Partner-status de nieuwe verificatie doorstaan."
+  ]
+}

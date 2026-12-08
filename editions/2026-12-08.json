@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-08",
+  "lead": {
+    "kicker": "Nederland · Google Shopping",
+    "title": "Onrust bij webwinkels: niemand weet wat Google Shopping eind januari gaat veranderen",
+    "summary": [
+      "Emerce meldt op 8 december dat Nederlandse webwinkels niet weten wat er eind januari 2027 met Google Shopping gebeurt. Google herschikt het advertentieblok voor webwinkels in de EER. In Italië verdwijnen vanaf 16 december tijdelijk de Shopping-advertenties van winkels en vergelijkingssites (CSS'en) uit Search, Afbeeldingen en Lens, inclusief lokale voorraadadvertenties. Gratis vermeldingen, tekstadvertenties, YouTube Shopping en display blijven.",
+      "Een geïnterviewde CSS-partner (Bigshopper) verwacht dat de winnende vergelijkingssite de hele carrousel krijgt, met naam en logo erboven, en dat klikprijzen stijgen doordat andere CSS'en minder tonen. Een vergelijkingssite (Kieskeurig.nl) noemt Google Shopping een belangrijke verkeersbron. Hoe de plekken verdeeld worden, is volgens het artikel nog onbekend. Dit sluit aan op eerder gemelde berichten over Italië en de EER-update."
+    ],
+    "why": "Heeft een klant Shopping of PMax-feed als belangrijke omzetbron, bepaal dan nu welk deel van de omzet daarvan afhangt en welke CSS-partner er wordt gebruikt. Zet in december en januari een wekelijkse check op CPC en omzet per kanaal, en bespreek met retailklanten een plan B met tekstadvertenties, YouTube Shopping en gratis vermeldingen.",
+    "sources": [
+      {"name": "Emerce", "url": "https://www.emerce.nl/nieuws/onrust-webwinkels-veranderingen-google-shopping"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Nieuw filter in Google Ads om uitgesloten producten te tonen of te verbergen",
+          "summary": "In het onderdeel Producten staat een filter waarmee je kiest of uitgesloten producten in de lijst zichtbaar zijn. Het is een losse waarneming van een adverteerder op LinkedIn; Google heeft niets aangekondigd en noemt geen uitrolmoment.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-filter-excluded-products-42687.html"}
+          ]
+        },
+        {
+          "title": "Google Ads publiceert helppagina over het campagnebegeleidingspaneel voor Demand Gen",
+          "summary": "Er is een nieuwe helppagina over het 'campaign guidance panel' in Demand Gen-campagnes. In de lijst van PPC News Feed is alleen de aankondiging zichtbaar; de inhoud van de pagina hebben we niet gelezen.",
+          "impact": "laag",
+          "sources": [
+            {"name": "PPC News Feed", "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-documents-demand-gen-campaign-guidance-panel/"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "Google zoekt engineer om advertenties naar de Gemini-app te brengen",
+          "summary": "Een vacature bij Google DeepMind voor een director of engineering noemt als doel 'advertising to the Gemini app'. Volgens PPC Land zei Google-baas Philipp Schindler dat AI Mode de hoofdfocus voor advertenties is en dat Google niets overhaast. Er is geen lanceringsdatum; het is een signaal, geen aankondiging.",
+          "impact": "laag",
+          "sources": [
+            {"name": "PPC Land", "url": "https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/"},
+            {"name": "Search Engine Roundtable (recap 7 december)", "url": "https://www.seroundtable.com/recap-12-07-2026-42698.html"}
+          ]
+        },
+        {
+          "title": "OpenAI test ChatGPT-advertenties met meerdere afbeeldingen en call-to-action",
+          "summary": "Volgens het dagoverzicht van Search Engine Roundtable test OpenAI advertenties in ChatGPT met meerdere afbeeldingen en een knop. Meer details (markten, adverteerders, timing) hebben we niet gecontroleerd; we hebben alleen de samenvatting gezien.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/recap-12-07-2026-42698.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TikTok, LinkedIn & overig social",
+      "items": [
+        {
+          "title": "TikTok test uitgelichte reacties in zoekresultaten",
+          "summary": "Bij sommige zoekopdrachten toont TikTok een vak met populaire reacties, met een 'see more' voor een langere lijst. Het komt uit schermafbeeldingen van een app-onderzoeker; TikTok zelf heeft niets bevestigd. Mogelijk relevant voor hoe merken zichtbaar worden via reacties.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Social Media Today", "url": "https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nederland",
+      "items": [
+        {
+          "title": "Black Friday verdringt Sint en Kerst op de marketingkalender",
+          "summary": "Volgens Emerce schuift Black Friday Sinterklaas en Kerst naar de achtergrond in marketingplannen en beginnen sommige retailers hun kortingsperiode al in oktober. Alleen de samenvatting op de homepage is gezien.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Emerce", "url": "https://www.emerce.nl/nieuws/black-friday-verdringt-sint-kerst-marketingkalender"}
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Nederlandse koper neemt adtech-tak van ProSiebenSat.1 over", "source": "Emerce", "url": "https://www.emerce.nl/nieuws/nederlander-koopt-adtechtak-prosiebensat1"},
+    {"title": "Nielsen splitst in vier; Nielsen rondde op 30 november de overname van DoubleVerify af", "source": "PPC Land", "url": "https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/"},
+    {"title": "Threads legt uit hoe de content-distributie werkt", "source": "Social Media Today", "url": "https://www.socialmediatoday.com/news/threads-shares-insights-into-content-distribution/876628/"},
+    {"title": "YouTube lanceert platform-insights-dashboard voor merken", "source": "Social Media Today", "url": "https://www.socialmediatoday.com/news/youtube-launches-platform-insights-dashboard/876629/"},
+    {"title": "Persoonsgegevens gelekt bij fulfillmentbedrijf Monta", "source": "Emerce", "url": "https://www.emerce.nl/nieuws/persoonsgegevens-gelekt-fulfillmentbedrijf-monta"}
+  ],
+  "actions": [
+    "Breng per Shopping-klant in kaart hoeveel omzet van Shopping/PMax-feeds komt en welke CSS-partner wordt gebruikt, vooruitlopend op de EER-wijziging eind januari.",
+    "Zet voor retailklanten een wekelijkse check op CPC en omzet per kanaal tot na de Shopping-wijziging, en bereid een plan B voor."
+  ]
+}
