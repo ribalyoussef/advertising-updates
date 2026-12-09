@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-09",
+  "lead": {
+    "kicker": "Google · Search-advertenties",
+    "title": "Google test advertenties bij vroege onderzoeksvragen en wil zoekadvertenties 'opnieuw uitvinden'",
+    "summary": [
+      "Nick Fox, bij Google verantwoordelijk voor Search en advertenties, zei op 7 december op Fortune Brainstorm AI dat Google de afgelopen weken is begonnen met een pilot voor advertenties bij vroege onderzoeksvragen in Search. Volgens Search Engine Journal is de pilot in een 'early stages'-fase en heeft Google zo'n advertentieproduct op ontdekkingsniveau nog nooit gehad. Welk formaat het is, waar de advertenties staan, welke adverteerders meedoen en in welke markten, is niet bekendgemaakt.",
+      "AdExchanger meldt dat Fox spreekt over het 'opnieuw uitvinden' van de advertentie-ervaring in Search, met 'relevante, behulpzame advertenties door de hele funnel'. Fox noemde AI-search een tweede fase die tijd kost om te gelde te maken. Details over het nieuwe formaat zijn er niet. De berichtgeving berust op een toelichting op een evenement, niet op een officiële productaankondiging."
+    ],
+    "why": "Nu nog geen actie, wel een signaal: advertenties verschuiven naar de oriënterende fase van de zoekreis, waar zoekwoordtargeting minder bepalend is. Houd Google-aankondigingen in de gaten, zorg dat feeds, assets en conversiemeting op orde zijn en bespreek met klanten met een lange orienteringsfase hoe ze daar zichtbaar willen zijn.",
+    "sources": [
+      {"name": "Search Engine Journal", "url": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/"},
+      {"name": "AdExchanger", "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-09122026/"},
+      {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-reinventing-search-ads-42720.html"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Aanbevelingen negeren kan nu tot 7 dagen, 30 dagen, 60 dagen, 6 maanden of een eigen einddatum",
+          "summary": "Bij het afwijzen van een aanbeveling kies je nu zelf hoe lang en voor één aanbeveling of voor alle huidige en toekomstige aanbevelingen van dat type in het account. Google heeft dit niet officieel aangekondigd: het kwam van een adverteerder op X (7 december) en Search Engine Roundtable (8 december). De helppagina noemt nog alleen 30 of 60 dagen en het is onduidelijk of het voor alle accounts beschikbaar is.",
+          "impact": "laag",
+          "sources": [
+            {"name": "PPC Land", "url": "https://ppc.land/google-ads-lets-advertisers-snooze-recommendations-until-a-date-they-pick/"},
+            {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-dismiss-recommendations-time-period-42708.html"}
+          ]
+        },
+        {
+          "title": "Google test 'suggested' kolommen in Google Ads-rapportage",
+          "summary": "Google Ads test op account-, campagne-, advertentiegroep- en advertentieniveau voorgestelde kolommen in rapporten. Alleen de test is gemeld; we hebben de details niet kunnen lezen en er is geen uitrolmoment bekend.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-suggested-columns-42693.html"}
+          ]
+        },
+        {
+          "title": "Merchant Center vraagt een passkey voor gevoelige acties",
+          "summary": "Volgens Google moet je in Merchant Center een passkey gebruiken voor gevoelige acties, zoals het wijzigen van de winkel-URL en het beheren van gebruikers en toegang. Inloggen zelf verandert niet. De handhaving begon volgens zoekresultaten op 29 oktober 2026 en wordt gefaseerd uitgerold; we hebben de officiële helppagina niet zelf kunnen openen.",
+          "impact": "middel",
+          "sources": [
+            {"name": "Google Merchant Center Help", "url": "https://support.google.com/merchants/answer/18752526"},
+            {"name": "PPC News Feed", "url": "https://ppcnewsfeed.com/ppc-news/2026-12/passkey-required-key-merchant-center-tasks/"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "ChatGPT-advertenties krijgen een knop die een chat met een AI-agent opent",
+          "summary": "Search Engine Roundtable meldt dat ChatGPT Ads een chatknop toevoegt aan advertenties. Search Engine Land schrijft dat ChatGPT Ads een jaarlijkse omzet-run-rate van 3 miljard dollar haalt. Beide berichten kennen we alleen uit de kop en een samenvatting; de details en beschikbaarheid buiten de VS hebben we niet gecontroleerd.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/openai-chatgpt-ads-enable-agent-chats-42703.html"},
+            {"name": "Search Engine Land", "url": "https://searchengineland.com/chatgpt-ads-hits-3-billion-annualized-revenue-run-rate-503815"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Meta",
+      "items": [
+        {
+          "title": "Meta: nieuwe advertentievoorwaarden voorlopig on hold",
+          "summary": "Een blog van Digital Marketing Clues meldt dat de update van Meta's Commercial en Self-Serve Ad Terms is uitgesteld en dat de bestaande voorwaarden gelden. We hebben dit niet bij Meta zelf bevestigd gezien.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Digital Marketing Clues", "url": "https://digitalmarketingclues.com/meta-ads-december-2026-28-day-value-window-terms-on-hold/"}
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Amazon en Google veranderen in 2027 hoe advertentie-impressies worden geteld", "source": "AdExchanger", "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-09122026/"},
+    {"title": "Omdia: Meta, TikTok en YouTube krijgen 72% van de videoadvertenties in 2031", "source": "Broadband TV News", "url": "https://broadbandtvnews.com/2026/12/08/meta-tiktok-and-youtube-to-take-72-of-video-advertising-by-2031"},
+    {"title": "Advertentieaccounts voorbereiden op de feestdagen", "source": "Search Engine Land", "url": "https://searchengineland.com/how-to-holiday-proof-your-ad-accounts-503714"}
+  ],
+  "actions": [
+    "Controleer of de Merchant Center-beheerders van klanten een passkey hebben ingesteld voor gevoelige acties.",
+    "Houd de Google-pilot voor advertenties bij vroege onderzoeksvragen in de gaten en meld nieuwe details in de volgende editie.",
+    "Als je aanbevelingen in Google Ads negeert: kies bewust de duur en het bereik in het nieuwe menu."
+  ]
+}
