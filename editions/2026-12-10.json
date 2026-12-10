@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-10",
+  "lead": {
+    "kicker": "Meta · Privacy & regelgeving",
+    "title": "Meta verliest zaak bij het EU-gerecht: gedragsgebaseerde advertentietargeting in de EER kan alleen met toestemming",
+    "summary": [
+      "Het Gerecht van de EU wees op 9 december het beroep van Meta tegen Urgent Binding Decision 01/2023 van het EDPB af. Daarmee blijft het verbod staan om Facebook- en Instagramdata voor gedragsgebaseerde advertenties te gebruiken op basis van contract of gerechtvaardigd belang. Toestemming is de enige route. Volgens PPC Land vallen ook locatie- en advertentie-interactiedata onder gedragsdata en geldt het besluit voor alle toezichthouders in de EER, zonder einddatum.",
+      "Meta kan nog in hoger beroep bij het Hof van Justitie, maar alleen op rechtspunten. Het artikel gaat niet in op de gevolgen voor adverteerders; dat is onze eigen lezing. Over wat Meta nu in de praktijk verandert is nog niets bekend."
+    ],
+    "why": "Er hoeft vandaag niets te veranderen, maar de lijn voor Meta-targeting in de EER wordt strenger. Controleer bij klanten of de consent-opzet (CMP, Consent Mode, Conversions API met toestemmingssignalen) klopt en volg of Meta zijn advertentievoorwaarden of EU-aanbod aanpast.",
+    "sources": [
+      {"name": "PPC Land", "url": "https://ppc.land/meta-loses-eu-court-fight-on-ad-data-as-claude-climbs-googles-2026-lists/"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Shopping-advertenties krijgen een AI-label in de carrousel",
+          "summary": "Search Engine Roundtable meldt een klein label (cirkel met een i) naast AI-tekst in de Shopping-carrousel in Google Search. Het voorbeeld komt van een LinkedIn-post van een adverteerder; Google heeft het niet officieel toegelicht, dus het is onduidelijk wat het label precies aanduidt en hoe breed het wordt getoond.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-shopping-ads-ai-label-42711.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "Google Analytics: Ask Advisor is live in bèta, voorlopig alleen voor Engelstalige properties",
+          "summary": "De Gemini-gebaseerde assistent beantwoordt vragen over de data van een property met inzichten, visualisaties en links naar rapporten, en kan uitleggen waarom een cijfer veranderde, bijvoorbeeld een lagere conversieratio tijdens Cyber Week. Eerder was de functie alleen aangekondigd. Het is bèta en alleen beschikbaar voor properties in het Engels.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Social Media Today", "url": "https://www.socialmediatoday.com/news/google-analytics-adds-ai-data-tool/876758/"}
+          ]
+        },
+        {
+          "title": "Search Console krijgt een API voor AI-prestatiedata",
+          "summary": "Volgens Search Engine Roundtable heeft Google een API toegevoegd voor AI-prestatiedata en platform properties in Search Console. De details zijn alleen via de kop bekend; de pagina zelf hebben we niet gelezen.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-sc-ai-api-access-42726.html"}
+          ]
+        },
+        {
+          "title": "ChatGPT-advertenties met groot beeldformaat worden nog uitgerold",
+          "summary": "Search Engine Roundtable meldt dat OpenAI's 'hero'-advertentieformaat nog niet overal beschikbaar is. Bevestigde details over markten of beschikbaarheid in Nederland hebben we niet gezien.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Privacy & regelgeving",
+      "items": [
+        {
+          "title": "Britse toezichthouder onderzoekt of Meta rivaliserende AI-agents op WhatsApp blokkeert",
+          "summary": "De CMA is een onderzoek onder de Competition Act gestart. Er is nog geen bevinding. Voor adverteerders is dit vooral relevant voor de toekomst van zakelijke chat en AI-assistenten op WhatsApp.",
+          "impact": "laag",
+          "sources": [
+            {"name": "PPC Land", "url": "https://ppc.land/meta-faces-uk-probe-over-blocking-rival-ai-agents-on-whatsapp/"}
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Google December 2026 spam update is uitgerold", "source": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html"},
+    {"title": "TikTok toont de 'High Growth 30' van 2026, met onder meer e.l.f. Beauty, Gucci en Deliveroo", "source": "Social Media Today", "url": "https://www.socialmediatoday.com/news/tiktok-showcases-top-performing-brands-of-2026/876912/"},
+    {"title": "Meta lanceert nieuwe maatregelen tegen scams, onder meer waarschuwingen voor ouders", "source": "Social Media Today", "url": "https://www.socialmediatoday.com/news/meta-launches-new-initiatives-to-combat-scam-activity/876890/"},
+    {"title": "Reddit beperkt chat en openbare profielen voor 13- tot 17-jarigen", "source": "Social Media Today", "url": "https://www.socialmediatoday.com/news/reddit-enacts-teen-usage-restrictions/876770/"},
+    {"title": "Google deelt zijn Year in Search 2026", "source": "Social Media Today", "url": "https://www.socialmediatoday.com/news/google-shares-its-2026-year-in-search-overview/876882/"}
+  ],
+  "actions": [
+    "Controleer bij klanten met Meta-campagnes in de EER of consent-opzet en toestemmingssignalen in de Conversions API kloppen, naar aanleiding van de uitspraak van het EU-gerecht.",
+    "Herinnering uit eerdere editie: Google stopt Shopping-advertenties in Italië vanaf 16 december; check klanten die in Italië adverteren."
+  ]
+}
