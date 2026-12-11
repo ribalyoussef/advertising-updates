@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-11",
+  "lead": {
+    "kicker": "Google Ads · Meting",
+    "title": "Google heeft een bug opgelost die gesprekken via Google-doorschakelnummers uit de rapportage hield",
+    "summary": [
+      "Search Engine Roundtable meldt dat Google een wereldwijde bug heeft verholpen waardoor sommige oproepen via Google-doorschakelnummers bij advertenties op basis van een Google Bedrijfsprofiel niet in de belrapportage verschenen en niet als conversie telden. Een adverteerder signaleerde het probleem in juli; Google bevestigde het pas maanden later. De verloren historische data lijkt niet terug te halen.",
+      "Dezelfde adverteerder onderzoekt nog gerelateerde problemen, zoals oproepen die via het nummer van de belasset lopen in plaats van het ingestelde nummer van het bedrijfsprofiel, en ontbrekende gegevens in Call Details Forwarding. Hoe groot de gevolgen zijn per account is niet bekend."
+    ],
+    "why": "Heeft een klant belgerelateerde conversies via Bedrijfsprofiel-gekoppelde advertenties? Vergelijk de belconversies sinds de zomer met het werkelijke aantal telefoontjes, houd er rekening mee dat gegevens uit die periode te laag kunnen staan, en let bij biedstrategieën op vertekening door de ontbrekende conversies.",
+    "sources": [
+      {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-forwarding-numbers-bug-42728.html"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Asset Studio kan video's genereren uit afbeeldingen met gezichten",
+          "summary": "Eerder weigerde de videogenerator in Google Ads Asset Studio elke afbeelding met een persoon. De interface meldt nu dat dit wel kan. Thomas Eccel zag de wijziging; Barry Schwartz noemt het de moeite van het testen waard, bijvoorbeeld voor Paid Visual-campagnes. Een officiële aankondiging hebben we niet gezien.",
+          "impact": "middel",
+          "sources": [{"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-asset-studio-human-faces-42729.html"}]
+        },
+        {
+          "title": "Google test URL's onder gesponsorde resultaten in AI Mode",
+          "summary": "In AI Mode verschijnt bij sommige gesponsorde resultaten een webadres onder de kop. Barry Schwartz vergeleek dezelfde advertenties met en zonder adres en verwacht dat dit klikken kan verhogen. Het is een test; of het breder wordt uitgerold is onbekend.",
+          "impact": "laag",
+          "sources": [{"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html"}]
+        },
+        {
+          "title": "Het label 'Je bezoekt deze site vaak' verschijnt nu ook bij advertenties",
+          "summary": "Google toont het label 'You visit often' nu ook bij gesponsorde advertenties in Search; eerder zag je het alleen bij organische resultaten. Het is door anderen waargenomen en niet officieel aangekondigd.",
+          "impact": "laag",
+          "sources": [{"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-you-visit-often-label-42713.html"}]
+        }
+      ]
+    },
+    {
+      "name": "Privacy & regelgeving",
+      "items": [
+        {
+          "title": "AWS en Azure worden voor het eerst cloud-gatekeepers onder de DMA",
+          "summary": "De Europese Commissie wijst Amazon Web Services en Microsoft Azure aan als gatekeepers, op basis van een kwalitatieve beoordeling en ondanks dat ze de kwantitatieve drempels niet halen. Ze krijgen zes maanden om aan de regels te voldoen; PPC Land rekent dat uit op 8 juni 2027. Voor adverteerders is dit indirect van belang.",
+          "impact": "laag",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/uk-sets-limits-on-age-checks-as-aws-and-azure-become-eu-gatekeepers/"}]
+        },
+        {
+          "title": "Bundeskartellamt waarschuwt voor machtsconcentratie door AI-agents",
+          "summary": "In een werkdocument van 8 december beschrijft de Duitse toezichthouder risico's zoals shoppingagents die eigen producten voortrekken en platforms die rivaliserende agents blokkeren. Het is verkennend: er is geen zaak geopend en er zijn geen nieuwe regels voorgesteld.",
+          "impact": "laag",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/bundeskartellamt-warns-ai-shopping-agents-may-shop-for-their-owners/"}]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Google Ads API versie 26.3 is uit", "source": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-api-version-262-42739.html"},
+    {"title": "Meta lanceert nieuwe maatregelen tegen oplichting, waaronder sextortion-meldingen voor ouders op Instagram", "source": "Social Media Today", "url": "https://www.socialmediatoday.com/news/meta-launches-new-initiatives-to-combat-scam-activity/876890/"},
+    {"title": "Amazon voegt vertaling van sponsored ads toe voor België en vier andere markten", "source": "PPC Land", "url": "https://ppc.land/amazons-sponsored-ads-translation-adds-belgium-and-four-other-markets/"}
+  ],
+  "actions": [
+    "Controleer bij klanten met belconversies via Bedrijfsprofiel-advertenties of de cijfers sinds de zomer kloppen met het werkelijke aantal telefoontjes.",
+    "Test Asset Studio-video's met gezichten voor Paid Visual-campagnes waar dat past."
+  ]
+}
