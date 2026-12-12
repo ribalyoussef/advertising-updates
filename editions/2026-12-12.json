@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-12",
+  "lead": {
+    "kicker": "Google Ads · Biedstrategieën",
+    "title": "Google past de uitleg over Smart Bidding aan: leerstatus maximaal 7 dagen, doelwijzigingen zonder reset",
+    "summary": [
+      "Search Engine Roundtable meldt, op basis van een vergelijking met een gearchiveerde versie, dat Google de helppagina van Performance Max heeft herschreven. Smart Bidding 'leert continu op de achtergrond'. De tijdelijke leerstatus duurt nu maximaal zeven dagen en geldt bij grote structurele wijzigingen; eerder sprak Google van één tot twee weken, soms tot zes.",
+      "Budgetwijzigingen werken volgens de nieuwe tekst direct door in de volgende veiling zonder leerstatus. Wijzigingen in doel-CPA, doel-ROAS en targeting werken meteen en wissen de historische data niet. Resultaten beoordeel je na twee conversiecycli of twee weken, wat het langst is. Google raadt aan niet meerdere biddoelen binnen één conversiecyclus aan te passen en heeft het advies om budgetten geleidelijk te verhogen geschrapt. Dit is Schwartz' lezing van de documentatie; een aparte aankondiging hebben we niet gezien."
+    ],
+    "why": "Dit raakt hoe we optimaliseren. Pas het interne beleid aan: minder lang wachten na grote wijzigingen, beoordeel campagnes na twee conversiecycli of twee weken en voer niet meerdere doelwijzigingen tegelijk door. Verifieer in de officiële helppagina vóórdat je dit aan klanten communiceert.",
+    "sources": [
+      {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-smart-bidding-continuously-learns-42733.html"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Nick Fox: Google wil zoekadvertenties 'opnieuw uitvinden' voor AI-zoeken",
+          "summary": "Volgens The Keyword zei Google-topman Nick Fox dat Google de komst van AI-zoeken gebruikt om zoekadvertenties te herbouwen. Er zijn nog geen formaten, lanceerdata of markten genoemd en in Google Ads verandert voorlopig niets. Eerder deze week werd al een pilot met advertenties in de ontdekfase van AI-zoeken gemeld.",
+          "impact": "laag",
+          "sources": [{"name": "The Keyword", "url": "https://www.thekeyword.co/news/google-rebuilding-search-ads"}]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "ChatGPT-advertenties: Max Bid en Max CPC verdwijnen in de week van 4 januari",
+          "summary": "Uit een e-mail van OpenAI aan adverteerders, aangehaald door Search Engine Roundtable, blijkt dat de biedopties Max Bid en Max CPC in de week van 4 januari 2027 worden uitgefaseerd. Daarnaast komt er een advertentielayout met een 'Vraag [merk] iets'-knop naar een Business Agent, kunnen productfeeds vanuit ChatGPT worden ingesteld en zijn er deelbare Business Agent-links, ook zonder campagne. Regionale beschikbaarheid is niet vermeld.",
+          "impact": "middel",
+          "sources": [{"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html"}]
+        }
+      ]
+    },
+    {
+      "name": "Privacy & regelgeving",
+      "items": [
+        {
+          "title": "Rechtszaak: Google-veilingen zouden gebruikersdata naar biedende partijen met Chinese banden sturen",
+          "summary": "In een Amerikaanse class action beweren zes Google-gebruikers dat Google via veilingen IP-adressen en identifiers deelde met MediaGo (Baidu), Pangle (ByteDance) en TemuDSP. Google vroeg op 4 december om afwijzing wegens ontbrekende schade, toestemming en het pseudonieme karakter van de data. De zitting is op 26 februari 2027. De onderbouwing is dun: de testresultaten rusten op 8 van circa 60 paginaladingen. Directe gevolgen voor onze campagnes zijn er niet.",
+          "impact": "laag",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/google-says-china-ad-data-suit-rests-on-8-of-60-test-page-loads/"}]
+        },
+        {
+          "title": "EU-onderzoek: AI-modellen verschillen sterk in het vermelden van gesponsorde producten",
+          "summary": "In een rapport van de Europese Commissie (9 december) noemde Gemini 3.8 Flash gesponsorde producten in 95,8% van de gevallen zonder dit te melden, GPT-6 Luna in 70,8% en Claude Sonnet 5.5 in 3,2%. Het zijn API-tests onder studieomstandigheden, niet de live advertentieproducten van ChatGPT of Google. Het rapport laat wel zien welke maatstaven toezichthouders kunnen gaan gebruiken voor betaalde plaatsing in chatantwoorden.",
+          "impact": "laag",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/eu-shopping-test-gemini-3-8-flash-didnt-disclose-sponsors-95-8-of-the-time/"}]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Optimizely krijgt Zweedse goedkeuring om EU-data naar eigen bedrijven buiten de EU te verplaatsen", "source": "PPC Land", "url": "https://ppc.land/optimizely-wins-swedish-approval-to-move-eu-data-to-its-own-companies-abroad/"},
+    {"title": "Instagram lanceert in India een achtdelige serie waarin reageerders het verhaal sturen", "source": "PPC Land", "url": "https://ppc.land/instagrams-eight-episode-series-in-india-lets-commenters-steer-the-plot/"}
+  ],
+  "actions": [
+    "Pas het optimalisatiebeleid voor Smart Bidding aan op de nieuwe richtlijnen (leerstatus maximaal 7 dagen, evalueren na twee conversiecycli) zodra de officiële helppagina dit bevestigt.",
+    "Heeft een klant plannen voor ChatGPT-advertenties? Controleer of Max Bid of Max CPC wordt gebruikt en kies een alternatief vóór de week van 4 januari."
+  ]
+}
