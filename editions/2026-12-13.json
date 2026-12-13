@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-13",
+  "lead": {
+    "kicker": "Google Ads · API",
+    "title": "Google Ads API v26.3 is uit: lift-metrics, hotelsegmenten en een foutmelding bij Demand Gen-migratie",
+    "summary": [
+      "Google heeft op 9 december versie 26.3 van de Google Ads API uitgebracht, een kleine release zonder breaking changes. Nieuw zijn statistische uitkomstmetrics voor lift-meting (met een nieuwe enum) en ondersteuning voor segmenten voor hotelboekingen en verticale advertenties.",
+      "Ook is vastgelegd dat de API een fout geeft als je een gemigreerde Demand Gen-campagne activeert voordat de oorspronkelijke campagne is verwijderd, of terwijl er al een andere gemigreerde campagne van dezelfde oorsprong actief is. Daarnaast is de documentatie over goedkeuring door meerdere partijen verduidelijkt. We baseren ons op de samenvatting in zoekresultaten en secundaire coverage; de volledige officiële release notes konden we niet inzien."
+    ],
+    "why": "Alleen relevant als we scripts, Looker Studio-koppelingen of tools via de API aansturen. Laat wie de API-koppelingen beheert de release notes doorlopen, vooral waar Demand Gen-migraties via de API lopen.",
+    "sources": [
+      {
+        "name": "Search Engine Roundtable",
+        "url": "https://www.seroundtable.com/google-ads-api-version-262-42739.html"
+      },
+      {
+        "name": "PPC News Feed",
+        "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-api-v26-3-metrics-and-compatibility-updates/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Google test zoekadvertenties voor mensen die nog aan het oriënteren zijn",
+          "summary": "PPC Land meldt, op basis van een uitspraak van Nick Fox op 7 december, dat Google 'de afgelopen weken' is begonnen met een pilot voor advertenties bij vroege, verkennende zoekopdrachten. Er is geen format, land of prijs bekend en Google heeft hier geen blogpost over gepubliceerd. Dit sluit aan op het eerder gemelde ontdekfase-pilot.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/tf1-bids-eur1-9bn-for-m6-as-google-tests-search-ads-for-people-just-browsing/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nederland",
+      "items": [
+        {
+          "title": "Bouygues, TF1 en RTL Group in exclusieve gesprekken over overname van M6 voor €1,9 miljard",
+          "summary": "Op 9 december tekenden de partijen een intentieverklaring. Volgens PPC Land worden jaarlijks circa €300 miljoen synergievoordelen verwacht, waarvan de helft online; een overeenkomst wordt in het eerste kwartaal van 2027 verwacht. Relevant als achtergrond voor de Franse tv- en digitale advertentiemarkt, niet voor lopende campagnes.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/tf1-bids-eur1-9bn-for-m6-as-google-tests-search-ads-for-people-just-browsing/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "title": "Amazon-klikprijzen stijgen niet met Kerst, blijkt uit data van 54 verkopers (Sellrbox)",
+      "source": "PPC Land",
+      "url": "https://ppc.land/amazon-clicks-cost-no-more-at-christmas-sellrbox-data-from-54-sellers-shows/"
+    }
+  ],
+  "actions": [
+    "Italië-reminder: Shopping-advertenties verdwijnen daar op 16 december tijdelijk; check of we klanten hebben die in Italië adverteren.",
+    "Laat de beheerder van API-koppelingen de release notes van Google Ads API v26.3 doornemen, vooral bij Demand Gen-migraties."
+  ]
+}
