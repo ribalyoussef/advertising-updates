@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-14",
+  "lead": {
+    "kicker": "Meta · Storing",
+    "title": "Storing bij Meta: Ads Manager en WhatsApp Business API hebben 'hoge verstoringen'",
+    "summary": [
+      "Op maandag 14 december bevestigt de statuspagina van Meta voor bedrijven hoge verstoringen bij Ads Manager en de WhatsApp Business API. Volgens Startup Fortune begon de storing rond 9:20 uur IST (3:50 uur Britse tijd) en was ze bij publicatie nog niet opgelost; Meta zegt de problemen 'actief' aan te pakken, maar noemt geen oorzaak of hersteltijd.",
+      "Een andere bron meldt dat adverteerders geen advertenties kunnen aanmaken of bewerken, terwijl de levering van lopende advertenties normaal lijkt te draaien. Dat laatste hebben we niet bij Meta zelf bevestigd gezien. Ook consumentenapps hadden volgens Downdetector-meldingen last, vooral in de VS, India en Spanje; dat zijn gebruikersmeldingen, geen geverifieerde data."
+    ],
+    "why": "Plan vandaag geen grote wijzigingen of nieuwe lanceringen in Ads Manager en controleer lopende campagnes en rapportages pas als de storing voorbij is. Klanten met WhatsApp-berichten of -flows via de Business API kunnen uitval merken: check de statuspagina van Meta voordat je een fout bij ons zoekt.",
+    "sources": [
+      {
+        "name": "Startup Fortune",
+        "url": "https://startupfortune.com/metas-whatsapp-business-api-and-ads-manager-hit-by-monday-outage/"
+      },
+      {
+        "name": "India TV News",
+        "url": "https://www.indiatvnews.com/technology/news/meta-confirms-issues-with-ads-manager-ad-creation-and-reporting-services-face-high-disruptions-2026-12-14-1061799"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Google start checkout in YouTube-advertenties in de VS",
+          "summary": "Volgens een samenvatting van TechRepublic (10 december) rolt Google checkout via het Universal Commerce Protocol uit voor in aanmerking komende YouTube-advertenties op telefoons en tv's in de VS. De pagina zelf gaf een 403, dus we baseren ons op de samenvatting. Voor Nederland is niets aangekondigd.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "TechRepublic",
+              "url": "https://www.techrepublic.com/article/news-youtube-ads-google-pay-checkout/"
+            }
+          ]
+        },
+        {
+          "title": "Nieuwe helppagina over commerce media-rapportage voor retailers en marketplaces",
+          "summary": "Search Engine Land meldt dat Google Ads rapportage introduceert waarmee retailers en marketplaces de geaggregeerde prestaties van hun merk- en verkooppartners zien. Alleen de kop en samenvatting zijn gezien (de pagina gaf een 403); beschikbaarheid in Europa is onbekend.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "Search Engine Land",
+              "url": "https://searchengineland.com/google-ads-introduces-commerce-media-reporting-for-retailers-and-marketplaces-504219"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Advertising",
+      "items": [
+        {
+          "title": "Microsoft: PMax, Search en Audience kunnen ook op Pinterest en in de Discover-feed draaien",
+          "summary": "Volgens PPC Land, op basis van de productnieuwsbrief van 10 december, kunnen Performance Max-, Search- en Audience-campagnes extra inventaris op Pinterest bereiken, en campagnes die display-plaatsingen gebruiken ook de Discover-feed van Edge en Windows. De Pinterest-koppeling geldt voor Noord-Amerika, Australië en Nieuw-Zeeland, dus niet voor Europa; Discover is er voor onder meer de VS, het VK en Canada. Daarnaast verschijnen in de nieuwsbrief AI Max-URL-inclusies en meer PMax-controles (zoals leeftijds- en geslachtsuitsluitingen), deels nog in uitrol of pilot.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/microsoft-names-the-campaigns-that-reach-pinterest-and-its-discover-feed/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "title": "TikTok Shop gaat in de eerste helft van 2027 live in Canada",
+      "source": "PPC Land",
+      "url": "https://ppc.land/tiktok-shop-books-canada-for-2027-with-creators-on-commission"
+    },
+    {
+      "title": "TikTok publiceert leerpad over AI-oplossingen voor adverteerders (Symphony, MCP Server)",
+      "source": "PPC Land",
+      "url": "https://ppc.land/tiktoks-four-course-ai-path-teaches-advertisers-to-hand-ad-work-to-agents"
+    },
+    {
+      "title": "Podric: Nederlandse podcasts geven merken jaarlijks 40 tot 72 miljoen euro aan gratis reclamewaarde weg",
+      "source": "Emerce",
+      "url": "https://www.emerce.nl/nieuws/podcasts-geven-miljoenen-mediawaarde-merken-weg"
+    },
+    {
+      "title": "Koffiedik Kijken, marcom-nieuwjaarsbijeenkomst van Adformatie, DDMA, bvA en VIA, op 7 januari 2027 in Amsterdam",
+      "source": "Emerce",
+      "url": "https://www.emerce.nl/agenda"
+    }
+  ],
+  "actions": [
+    "Check de statuspagina van Meta voordat je vandaag campagnes aanpast; stel grote wijzigingen uit tot de storing is opgelost.",
+    "Italië-reminder: Shopping-advertenties verdwijnen daar op 16 december tijdelijk; check klanten die in Italië adverteren.",
+    "LinkedIn: controleer of EU-campagnes vanaf 15 december een politieke verklaring hebben (zie week 50)."
+  ]
+}

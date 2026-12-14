@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-14",
+  "lead": {
+    "kicker": "Meta · Privacy",
+    "title": "Meta verliest bij het EU-gerecht: gedragsgebaseerde targeting in de EER kan alleen met toestemming",
+    "summary": [
+      "Het Gerecht van de EU wees op 9 december het beroep van Meta tegen het bindende EDPB-besluit af. Facebook- en Instagramdata gebruiken voor gedragsgebaseerde advertenties kan in de EER dus niet op basis van contract of gerechtvaardigd belang; toestemming is de enige route. Meta kan nog in hoger beroep bij het Hof van Justitie, maar alleen op rechtspunten.",
+      "Wat Meta in de praktijk gaat aanpassen is nog onbekend. Eerder deze week werd bovendien gemeld dat Meta de update van zijn advertentievoorwaarden voorlopig on hold zette (alleen via een blog, niet bij Meta bevestigd)."
+    ],
+    "why": "Controleer deze week bij klanten met Meta-campagnes in de EER of de consent-opzet klopt (CMP, Consent Mode, Conversions API met toestemmingssignalen) en volg of Meta zijn voorwaarden of EU-aanbod aanpast.",
+    "sources": [
+      {
+        "name": "PPC Land",
+        "url": "https://ppc.land/meta-loses-eu-court-fight-on-ad-data-as-claude-climbs-googles-2026-lists/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Smart Bidding: leerstatus maximaal 7 dagen, doelwijzigingen zonder reset",
+          "summary": "Volgens Search Engine Roundtable, op basis van een herschreven helppagina, duurt de leerstatus nu maximaal zeven dagen. Wijzigingen in doel-CPA, doel-ROAS en budget werken direct door; beoordeel resultaten na twee conversiecycli of twee weken. Het is Schwartz' lezing; een aparte aankondiging zagen we niet.",
+          "impact": "hoog",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-ads-smart-bidding-continuously-learns-42733.html"
+            }
+          ]
+        },
+        {
+          "title": "Bug in belrapportage via Google-doorschakelnummers opgelost",
+          "summary": "Sommige oproepen via doorschakelnummers bij Bedrijfsprofiel-advertenties ontbraken sinds de zomer in rapportage en conversies. De bug is verholpen, maar historische data lijkt niet terug te halen.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-ads-forwarding-numbers-bug-42728.html"
+            }
+          ]
+        },
+        {
+          "title": "Tag Diagnostics waarschuwt voor onvolledige Google tag gateway-opzet",
+          "summary": "Twee nieuwe diagnoses: een melding als niet alle pagina's de tags via het eigen domein laden en als geolocatiegegevens ontbreken. Ask Advisor moet 'binnenkort' kapotte conversietags ook kunnen herstellen.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "PPC News Feed",
+              "url": "https://ppcnewsfeed.com/ppc-news/2026-12/tag-diagnostics-flags-incomplete-google-tag-gateway-setups/"
+            }
+          ]
+        },
+        {
+          "title": "Merchant Center vraagt een passkey voor gevoelige acties",
+          "summary": "Voor onder meer het wijzigen van de winkel-URL en het beheren van gebruikers is een passkey nodig; gefaseerde uitrol. Zorg dat beheerders er een hebben.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Google Merchant Center Help",
+              "url": "https://support.google.com/merchants/answer/18752526"
+            }
+          ]
+        },
+        {
+          "title": "Asset Studio kan video's genereren uit afbeeldingen met gezichten",
+          "summary": "Eerder geweigerd, nu toegestaan volgens de interface. Niet officieel aangekondigd; de moeite van het testen waard voor Paid Visual-campagnes.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-ads-asset-studio-human-faces-42729.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "Google test advertenties bij vroege onderzoeksvragen en wil zoekadvertenties 'opnieuw uitvinden'",
+          "summary": "Nick Fox meldde een pilot in een vroege fase voor advertenties bij verkennende zoekopdrachten, en zei de zoekadvertenties te willen herbouwen voor AI-zoeken. Geen formaten, markten of data bekend; in Google Ads verandert voorlopig niets.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Search Engine Journal",
+              "url": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/"
+            },
+            {
+              "name": "The Keyword",
+              "url": "https://www.thekeyword.co/news/google-rebuilding-search-ads"
+            }
+          ]
+        },
+        {
+          "title": "ChatGPT-advertenties: Max Bid en Max CPC verdwijnen in de week van 4 januari",
+          "summary": "Volgens een e-mail van OpenAI aan adverteerders, aangehaald door Search Engine Roundtable. Er komt ook een chatknop naar een Business Agent. Regionale beschikbaarheid is niet vermeld.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Meta",
+      "items": [
+        {
+          "title": "Meta: nieuwe advertentievoorwaarden voorlopig on hold",
+          "summary": "Volgens één blog is de update van de Commercial en Self-Serve Ad Terms uitgesteld. Niet bij Meta zelf bevestigd.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "Digital Marketing Clues",
+              "url": "https://digitalmarketingclues.com/meta-ads-december-2026-28-day-value-window-terms-on-hold/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Advertising",
+      "items": [
+        {
+          "title": "Copilot diagnoseert problemen met conversietracking",
+          "summary": "Bij een niet-geverifieerde UET-tag of 7 dagen zonder conversies verschijnt een 'Investigate'-optie. Rolloutdatum onbekend.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC News Feed",
+              "url": "https://ppcnewsfeed.com/ppc-news/2026-12/microsoft-copilot-diagnoses-conversion-tracking-issues/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Privacy & regelgeving",
+      "items": [
+        {
+          "title": "AWS en Azure worden cloud-gatekeepers onder de DMA",
+          "summary": "Zes maanden om aan de regels te voldoen (volgens PPC Land tot 8 juni 2027). Indirect relevant voor adverteerders.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/uk-sets-limits-on-age-checks-as-aws-and-azure-become-eu-gatekeepers/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dit komt eraan",
+      "items": [
+        {
+          "title": "15 december: LinkedIn weigert EU-campagnes zonder politieke verklaring",
+          "summary": "Vanaf morgen wijst LinkedIn EU-gerichte campagnes af zonder verklaring over politieke inhoud. Zorg dat die is ingesteld.",
+          "impact": "hoog",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/linkedin-will-block-eu-campaigns-without-a-political-declaration-from-dec-15/"
+            }
+          ]
+        },
+        {
+          "title": "16 december: Shopping-advertenties in Italië tijdelijk weg",
+          "summary": "Google stopt Merchant-, CSS- en lokale voorraadadvertenties in Search, Afbeeldingen en Lens in Italië (interim-voorlopige maatregel). Nederland is niet geraakt, maar eind januari volgt een herschikking in de EER waarvan de gevolgen onduidelijk zijn.",
+          "impact": "hoog",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/brussels-says-meta-failed-on-scam-ads-as-google-pulls-shopping-ads-from-italy/"
+            },
+            {
+              "name": "Emerce",
+              "url": "https://www.emerce.nl/nieuws/onrust-webwinkels-veranderingen-google-shopping"
+            }
+          ]
+        },
+        {
+          "title": "Week van 4 januari 2027: ChatGPT Max Bid en Max CPC vervallen",
+          "summary": "Buiten deze week, maar nu al gepland; zie hierboven.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "title": "Google December 2026 spam update is uitgerold",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html"
+    },
+    {
+      "title": "Dutch Search Awards: Fingerspitz grootste winnaar, Doublesmart wint Grote Prijs",
+      "source": "Emerce",
+      "url": "https://www.emerce.nl/wire/fingerspitz-grootste-winnaar-doublesmart-wint-grote-prijs-elfde-editie-dutch-search-awards"
+    },
+    {
+      "title": "Google Ads API v26.3 is uit",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-ads-api-version-262-42739.html"
+    },
+    {
+      "title": "EU-onderzoek: AI-modellen verschillen sterk in het vermelden van gesponsorde producten",
+      "source": "PPC Land",
+      "url": "https://ppc.land/eu-shopping-test-gemini-3-8-flash-didnt-disclose-sponsors-95-8-of-the-time/"
+    }
+  ],
+  "actions": [
+    "Voor 15 december: controleer bij EU-klanten op LinkedIn of de politieke verklaring is ingesteld.",
+    "Check klanten met Shopping in Italië voor 16 december en maak een plan voor de EER-herschikking eind januari.",
+    "Controleer consent-opzet bij Meta-klanten in de EER na de uitspraak van het EU-gerecht.",
+    "Pas het Smart Bidding-beleid aan (max. 7 dagen leerstatus, evalueren na twee conversiecycli) zodra de officiële helppagina dit bevestigt.",
+    "Vergelijk belconversies via Bedrijfsprofiel-advertenties sinds de zomer met het werkelijke aantal telefoontjes.",
+    "Klanten met ChatGPT Ads: kies een alternatief voor Max Bid/Max CPC vóór de week van 4 januari."
+  ]
+}
