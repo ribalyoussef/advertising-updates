@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-15",
+  "lead": {
+    "kicker": "Google Ads · Shopping",
+    "title": "Morgenochtend verdwijnen Shopping-advertenties in Italië: dit moet je vandaag nog nalopen",
+    "summary": [
+      "Zoals eerder gemeld haalt Google uiterlijk de ochtend van woensdag 16 december (Italiaanse tijd) Merchant Shopping-advertenties, CSS-advertenties en lokale voorraadadvertenties in Italië uit Search, Afbeeldingen en Lens, naar aanleiding van een verzoek om een voorlopige voorziening. Gratis productvermeldingen en Shopping-advertenties in andere landen blijven draaien. Een einddatum is er niet; Google werkt naar een nieuwe Shopping-ervaring voor de EER, waaronder Italië, in januari 2027.",
+      "Volgens Search Engine Roundtable verschuiven Performance Max-campagnes met volledige assets hun budget automatisch naar Search-tekst, YouTube, Discover, Gmail en Display, wat kort kan zorgen voor schommelingen in CPC en ROAS. PMax-campagnes met alleen een feed kunnen zonder creatieve assets niet op die plekken serveren. Google adviseert tekst-, beeld- en videoassets toe te voegen of een aanvullende Search-campagne te draaien."
+    ],
+    "why": "Check bij klanten met Italiaanse verkoop welke Shopping- en PMax-campagnes op Italië gericht zijn. Voeg waar nodig assets toe of zet een Search-campagne klaar, en verwacht dat budget en rendement de komende dagen verschuiven.",
+    "sources": [
+      {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-shopping-ads-italy-removal-42672.html"},
+      {"name": "Search Engine Land", "url": "https://searchengineland.com/google-to-temporarily-remove-shopping-ads-in-italy-503673"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "December Demand Gen Drop: Gemini Omni, kanaalrapport en shoppable CTV",
+          "summary": "In de 16e Demand Gen Drop (10 december) noemt Google onder meer Gemini Omni voor het aanpassen van beeld en video naar andere formaten, een kanaalprestatierapport en kanaalprioritering binnen CPA- of ROAS-doelen, shoppable CTV en Demand Gen in de Commerce Media Suite. Ook staan Google tag gateway, Data Manager, view-through-optimalisatie en Campaign Type Attribution in het lijstje. De post noemt geen uitrolgegevens of markten, dus beschikbaarheid in Nederland is niet bevestigd.",
+          "impact": "middel",
+          "sources": [
+            {"name": "Google Ads & Commerce blog", "url": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/"},
+            {"name": "PPC Land", "url": "https://ppc.land/googles-demand-gen-year-in-review-ten-tools-no-figures/"}
+          ]
+        },
+        {
+          "title": "Google Ads toont nu hoeveel ongeldig verkeer je niet hebt betaald",
+          "summary": "Sinds 12 november rolt Google de kaart 'Ongeldig verkeer' uit op de Overview-pagina, met geschatte besparing (gefilterd vóór facturering) en tegoed voor ongeldige activiteit die na afsluiting van de factuurperiode is ontdekt. Via 'Details bekijken' zie je cijfers per dag en campagne. De uitrol is geleidelijk en Google legt niet uit hoe de schatting wordt berekend, dus zie het als indicatie.",
+          "impact": "laag",
+          "sources": [
+            {"name": "PPC Land", "url": "https://ppc.land/google-ads-now-shows-how-much-invalid-traffic-advertisers-did-not-pay-for/"},
+            {"name": "Search Engine Land", "url": "https://searchengineland.com/google-ads-launches-invalid-traffic-overview-card-501498"}
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Nieuwe 'Search insights'-rapport in Google Ads combineert zoektermen met advertentiedata", "source": "PPC News Feed", "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-search-insights-report-shows-unified-data-view/"},
+    {"title": "Merchant Center: promotietitels met alleen een maximum ('Tot 50% korting') zijn in principe niet meer toegestaan", "source": "PPC News Feed", "url": "https://ppcnewsfeed.com/ppc-news/2026-12/merchant-center-restrictions-on-up-to-promotion-titles/"},
+    {"title": "Microsoft past prijsbeleid voor Product Ads aan voor Duitsland en het VK", "source": "PPC News Feed", "url": "https://ppcnewsfeed.com/ppc-news/2026-12/microsoft-updates-pricing-policy-germany-uk/"}
+  ],
+  "actions": [
+    "Controleer vandaag klanten met Shopping/PMax in Italië: assets toevoegen of Search-campagne klaarzetten vóór 16 december.",
+    "Bekijk of de kaart 'Ongeldig verkeer' al in klantaccounts staat en deel opvallende tegoeden met de klant.",
+    "Controleer Merchant Center-promoties met titels als 'Tot X% korting'."
+  ]
+}
