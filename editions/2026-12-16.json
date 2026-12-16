@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-16",
+  "lead": {
+    "kicker": "Google Ads · Merchant Center",
+    "title": "Merchant Center zet op 14 januari automatische beeldverbeteringen aan: check je productafbeeldingen",
+    "summary": [
+      "Sommige merchants krijgen van Google bericht dat vanaf 14 januari 2027 automatische verbeteringen worden toegepast op in aanmerking komende afbeeldingen met lage resolutie. Welke verbeteringen het precies betreft en of de instelling uit te zetten is, werd in de bron niet uitgewerkt.",
+      "Vandaag verdwijnen verder, zoals gisteren gemeld, de Shopping-advertenties in Italië tijdelijk uit Google; zie de editie van 15 december."
+    ],
+    "why": "Controleer bij webshopklanten of automatische beeldverbeteringen passen bij de merkuitstraling en zet ze zo nodig uit in Merchant Center vóór 14 januari.",
+    "sources": [
+      {
+        "name": "Search Engine Roundtable",
+        "url": "https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Aangepast beleid voor gezondheidszorg en medicijnen in januari 2027",
+          "summary": "Google publiceert in januari 2027 updates van het beleid voor Healthcare and medicines. Het verduidelijkt de regels voor vrij verkrijgbare medicijnen, farmaceutische adverteerders en online apotheken, met aanpassingen per land. Als enig land wordt Japan genoemd; of Nederland wordt geraakt is niet bevestigd.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-ads-updates-healthcare-policy-42760.html"
+            },
+            {
+              "name": "Google Ads Policy",
+              "url": "https://support.google.com/adspolicy/answer/18876139?hl=en"
+            }
+          ]
+        },
+        {
+          "title": "Shopping-advertenties in Italië: vandaag is de dag",
+          "summary": "Zoals gisteren gemeld verdwijnen vandaag, 16 december, de Merchant-, CSS- en lokale voorraad-Shopping-advertenties in Italië tijdelijk. Zie de editie van 15 december voor de details en acties.",
+          "impact": "hoog",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-shopping-ads-italy-removal-42672.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Meta",
+      "items": [
+        {
+          "title": "Meta schakelt automatische Pixel-events in tenzij je afmeldt",
+          "summary": "Adverteerders melden berichten dat automatische events voor bestaande Pixels na 30 dagen worden aangezet, tenzij je kiest voor opt-out; nieuwe events gaan na zeven dagen live als ze niet zijn beoordeeld. Dit komt uit één verzamelpagina, geen officiële aankondiging die wij zagen. Controleer dus zelf in Events Manager.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Meta Help Center",
+              "url": "https://www.facebook.com/business/help/1292598407460746"
+            },
+            {
+              "name": "AdsUploader",
+              "url": "https://adsuploader.com/blog/meta-ads-updates"
+            }
+          ]
+        },
+        {
+          "title": "Storing in Ads Manager en Marketing API (13-14 december)",
+          "summary": "Vanaf 22:50 uur Amerikaanse oostkusttijd op 13 december waren aanmaken, bewerken en rapportage niet beschikbaar; rond 2:30 uur was alles hersteld. Levering werd volgens de statuspagina niet genoemd als geraakt. Meta noemt een interne technische oorzaak.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "Meta status",
+              "url": "https://metastatus.com/ads-manager"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Advertising",
+      "items": [
+        {
+          "title": "Bing test afbeeldingen boven, onder en rechts van gesponsorde advertenties",
+          "summary": "Microsoft test beelden bij sponsored ads op meerdere plekken. Volgens de bron is de plaatsing rechts niet nieuw; of de andere plekken dat wel zijn, is onduidelijk. Het blijft een test.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/bing-sponsored-ads-images-above-below-right-42747.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "title": "Google AI Mode toont nu URL's bij gesponsorde advertenties (pagina niet geladen: 403, titel uit zoekresultaat)",
+      "source": "Search Engine Land",
+      "url": "https://searchengineland.com/google-ai-mode-now-displays-urls-on-sponsored-ads-504276"
+    },
+    {
+      "title": "Google Analytics introduceert deduplicatie van events uit meerdere bronnen",
+      "source": "Search Engine Land",
+      "url": "https://searchengineland.com/google-analytics-introduces-multi-source-event-deduplication-504254"
+    },
+    {
+      "title": "Google deelt gids voor het bijsturen van Smart Bidding-strategieën",
+      "source": "Search Engine Land",
+      "url": "https://searchengineland.com/google-shares-guide-to-adjusting-smart-bidding-strategies-for-growth-and-efficiency-504248"
+    },
+    {
+      "title": "Microsoft Ads Liaison vraagt waarom je Copilot-advertentiemetrics apart wilt zien; Google en Microsoft splitsen AI-prestaties nu niet uit",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/microsoft-advertising-copilot-ads-broken-out-42755.html"
+    },
+    {
+      "title": "Similarweb: 65% van de zoekopdrachten leidt niet tot een klik naar een externe site",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/search-usage-report-42757.html"
+    }
+  ],
+  "actions": [
+    "Italië: controleer vandaag of Shopping/PMax-klanten met Italiaanse verkoop zijn afgehandeld en volg budgetverschuivingen.",
+    "Meta-klanten in de EU: volg reach en CPM's en controleer in Events Manager of automatische Pixel-events gewenst zijn.",
+    "Merchant Center: bepaal voor 14 januari of automatische beeldverbeteringen aan moeten blijven staan."
+  ]
+}
