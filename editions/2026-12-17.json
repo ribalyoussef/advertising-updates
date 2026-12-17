@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-17",
+  "lead": {
+    "kicker": "Google Ads · Responsive Search Ads",
+    "title": "Google laat een callout, sitenaam of domein-URL als RSA-kop dienen: pin je koppen als je dat niet wilt",
+    "summary": [
+      "De helpdocumentatie voor responsive search ads zegt nu dat maximaal één callout, sitenaam of domein-URL als kop kan fungeren. Google-AI kan zo'n asset ook naar het begin van de beschrijving verplaatsen als dat beter zou presteren. Wil je dit voorkomen, dan adviseert de documentatie koppen te pinnen op positie 1, 2 en 3, met de waarschuwing dat dit de prestaties kan raken.",
+      "Barry Schwartz is er niet zeker van of dit een echte wijziging in de werking van RSA's is of alleen in de documentatie. Check dus in je accounts of er koppen verschijnen die je zelf niet hebt geschreven."
+    ],
+    "why": "Controleer bij klanten met strikte merk- of juridische tekstregels of RSA-koppen nog kloppen, en pin waar nodig. Weeg dat af tegen het prestatieverlies.",
+    "sources": [
+      {
+        "name": "Search Engine Roundtable",
+        "url": "https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Vier AI Max-updates worden deze week uitgerold",
+          "summary": "Er komen filters om campagnes met AI Max of tekstaanpassing te vinden, en een banner die bij Final URL-uitbreiding of Page feeds adviseert het Final URL-suffix te gebruiken in plaats van een trackingtemplate. Links in de rapporten Zoektermen en Assets openen nu de live landingspagina's, en tekstrichtlijnen werken sneller door. Een filter voor Final URL-uitbreiding volgt 'binnenkort'.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html"
+            }
+          ]
+        },
+        {
+          "title": "Google over te veel nepleads: sms-codes, kwalificerende vragen en CRM-data",
+          "summary": "Google wijst in een podcast op bestaande tools voor leadkwaliteit: sms-verificatie van telefoonnummers (alleen Search, kan volume en CPL beïnvloeden), kwalificerende meerkeuzevragen in leadformulieren en het koppelen van CRM- en offline data. Er zijn geen nieuwe functies of cijfers genoemd; beschikbaarheid verschilt per functie.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/googles-answer-to-junk-leads-sms-passcodes-custom-questions-and-crm-data/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "Google toont advertenties in AI Overviews en AI Mode in Brazilië en Mexico",
+          "summary": "Google breidt advertenties in AI-antwoorden uit naar twee nieuwe landen, in lijn met het eerder aangekondigde plan voor meer markten in het vierde kwartaal. Voor Nederland is geen datum genoemd in de bron.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html"
+            }
+          ]
+        },
+        {
+          "title": "Google toont signed-out gebruikers geen zoekresultaten voorbij pagina 3",
+          "summary": "Sinds 16 december krijgen niet-ingelogde gebruikers vanaf pagina vier een inlogpagina. Tools voor rankingtracking werden verstoord; AccuRanker toont posities 31-100 uit de laatste volledige meting en Semrush pauzeerde Organic Research-data. Google kondigde verder een core update aan voor januari 2027.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/applovin-bids-1-5bn-for-criteo-as-google-walls-off-search-results-past-30/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Privacy & regelgeving",
+      "items": [
+        {
+          "title": "Safari 27.3: Google-subdomeincookies niet meer beperkt tot 7 dagen, GPC-instelling erbij",
+          "summary": "Cookies van google.com-subdomeinen vallen niet meer onder de 7-dagencap, maar alleen als google.com de bezochte site is. Andere trackingsubdomeinen, ook server-side tagging op andere infrastructuur, blijven beperkt. Safari krijgt daarnaast een geavanceerde instelling om het Global Privacy Control-signaal te sturen; of die standaard aan staat is niet duidelijk.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/safari-27-3-lifts-a-7-day-cookie-cap-for-google-com-subdomains/"
+            }
+          ]
+        },
+        {
+          "title": "Frankrijk beboet Meta met €275 miljoen om de toelating van advertentieverifiers",
+          "summary": "De Franse mededingingsautoriteit vindt dat Meta zijn programma voor ad-verifiers niet objectief of transparant inrichtte en Adloox van 2016 tot 2022 weigerde. Daarnaast keurde het Europees Parlement regels goed waarmee platforms moeten terugbetalen aan banken als ze gemelde frauduleuze advertenties laten staan; grote platforms moeten ook de vergunning van financiële adverteerders controleren. De platformaansprakelijkheid gaat volgens PPC Land pas tussen oktober 2028 en januari 2029 in.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/france-fines-meta-eur275m-over-an-ad-checker-as-eu-makes-platforms-repay-scams/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "title": "AppLovin biedt $1,5 miljard op Criteo; besluit afhankelijk van aandeelhoudersstemming op 29 december",
+      "source": "PPC Land",
+      "url": "https://ppc.land/applovin-bids-1-5bn-for-criteo-as-google-walls-off-search-results-past-30/"
+    },
+    {
+      "title": "Merchant Center krijgt AI-gegenereerde korte producttitels voor visuele oppervlakken",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html"
+    }
+  ],
+  "actions": [
+    "Controleer RSA's van klanten met strikte tekstregels op ongewenste koppen en pin zo nodig.",
+    "Controleer of sms-verificatie of kwalificerende vragen helpen tegen nepleads bij leadgen-klanten.",
+    "Houd bij rankingtracking rekening met onvolledige data voorbij positie 30."
+  ]
+}
