@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-18",
+  "lead": {
+    "kicker": "Search · Core update",
+    "title": "Google kondigt al een core update voor januari 2027 aan, terwijl de decemberupdate nog loopt",
+    "summary": [
+      "Google heeft op 16 december de core update van januari 2027 vooraf aangekondigd. Die richt zich op hoe content wordt beoordeeld, waaronder versheid, en op langere, complexere zoekopdrachten. Er is geen exacte startdatum, alleen 'in januari'. De update geldt voor alle landen en talen.",
+      "De decemberupdate is op 2 december begonnen en liep op het moment van de bron nog. Twee updates kort na elkaar maken het lastig om oorzaken van schommelingen in organisch verkeer te scheiden. Of Google dit voortaan elke maand aankondigt, is speculatie van de auteur."
+    ],
+    "why": "Noteer voor klanten met veel organisch verkeer een controlepunt rond de feestdagen en begin januari, en trek bij verkeersdalingen de verklaring niet te snel naar advertentiewijzigingen.",
+    "sources": [
+      {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Merchant Center test AI-gegenereerde korte producttitels voor visuele formats",
+          "summary": "Merchant Center maakt met AI verkorte versies van producttitels voor visuele plekken zoals YouTube en Discover, waar lange titels worden afgekapt. Volgens Google verandert er niets aan titels in Search en Product Listing Ads, en stijgen de klikken gemiddeld met 5,5%. Dat cijfer komt van Google zelf.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Meta",
+      "items": [
+        {
+          "title": "Meta: 28 dagen optimalisatievenster voor in-app aankoopwaarde op Android",
+          "summary": "Voor in aanmerking komende Android-appcampagnes kan Meta optimaliseren op aankoopwaarde over 28 dagen in plaats van 7. In een test zou dat ruim 4,7% meer 28-daagse ROAS opleveren. De bron is een secundair vakbericht; Meta's eigen aankondiging is niet geraadpleegd.",
+          "impact": "laag",
+          "sources": [
+            {"name": "IT Brief Asia", "url": "https://itbrief.asia/story/meta-adds-28-day-app-ad-window-for-higher-value-users"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Advertising",
+      "items": [
+        {
+          "title": "Microsoft: LinkedIn-profieltargeting met lijsten van maximaal 10.000 bedrijven",
+          "summary": "Adverteerders kunnen bedrijvenlijsten uploaden voor LinkedIn-profieltargeting in Search-, Dynamic Search- en Shopping-campagnes. Per account kunnen 100 lijsten staan en een lijst is na aanmaken niet te bewerken. De bron is een bericht van een vakgenoot; de datum van de uitrol is daarin niet duidelijk.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Adriaan Dekker", "url": "https://adriaan-dekker.nl/you-can-now-target-up-to-10000-named-companies-in-microsoft-ads/"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Privacy & regelgeving",
+      "items": [
+        {
+          "title": "Parlementsstudie: besparing van de cookiebanner-plannen is dubbel geteld",
+          "summary": "Een studie voor het Europees Parlement (EPRS) stelt dat de Digital Omnibus-bepalingen hun doelen niet consistent halen. Volgens de studie berust de berekende besparing op een verouderd kostenbedrag uit 2014 en lijkt een deel van de gebruikerstijd dubbel te zijn meegeteld. Effecten op advertentie-inkomsten zijn buiten beschouwing gelaten.",
+          "impact": "laag",
+          "sources": [
+            {"name": "PPC Land", "url": "https://ppc.land/brussels-counted-cookie-banner-time-twice-parliament-study-says/"}
+          ]
+        },
+        {
+          "title": "Italië stelt minimumleeftijd voor sociale media op 15, maar nog zonder ingangsdatum",
+          "summary": "De Italiaanse Senaat nam op 16 december definitief een wet aan waarin zelfstandige accounts pas vanaf 15 jaar mogen (13 via een aan een ouder gekoppeld account). De regel gaat pas in na een EU-notificatieprocedure, die drie maanden tot meer dan een jaar kan duren, terwijl Brussel een eigen regeling bespreekt met ook 15 als grens. Voor adverteerders kan een betrouwbaarder leeftijdssignaal volgen.",
+          "impact": "laag",
+          "sources": [
+            {"name": "PPC Land", "url": "https://ppc.land/italy-sets-15-as-its-social-media-age-then-hands-the-clock-to-brussels/"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "Google betaalt $1 miljard in FTC-schikking en laat scholen AI-zoeken uitzetten",
+          "summary": "Google schikt met de FTC voor $1 miljard en laat scholen AI-zoeken uitschakelen zonder gewone Search uit te zetten. Voor adverteerders is dit vooral context bij de ontwikkeling van AI-zoekoppervlakken.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ai-search-schools-42785.html"}
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Google Ad Manager: price floors via code, 'Auto ads' als nieuwe naam voor codeless ad units", "source": "PPC Land", "url": "https://ppc.land/after-four-years-of-requests-google-lets-code-set-ad-manager-price-floors/"},
+    {"title": "Merchant Center: tabel voor geavanceerde verzendkosten groeit naar 50 rijen en 50 kolommen", "source": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-merchant-center-shipping-advanced-cost-table-increases-42699.html"},
+    {"title": "Emerce: WARC verwacht dat social het grootste deel van de extra advertentie-uitgaven levert", "source": "Emerce", "url": "https://www.emerce.nl/?post_type=news"}
+  ],
+  "actions": [
+    "Zet een controlepunt in de agenda voor organisch verkeer rond de decemberupdate en de januari-update.",
+    "Bekijk bij klanten met Android-appcampagnes of het 28-daagse waardevenster beschikbaar is."
+  ]
+}
