@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-19",
+  "lead": {
+    "kicker": "Google Ads · Locatiegroepen",
+    "title": "Google schrijft voor: koppel je locatiebron op accountniveau en let op bij het verwijderen van locaties",
+    "summary": [
+      "Google heeft de helppagina over locatiegroepen en filteren van Business Profile-koppelingen herschreven en hernoemd naar 'About location groups and GBP link filtering'. De werking is volgens het bericht niet veranderd, maar de documentatie is duidelijker over hoe je locaties hoort te beheren: koppel de locatiebron op accountniveau en gebruik locatiegroepen om per campagne of advertentiegroep locaties te kiezen.",
+      "Een locatie verwijderen uit een groep op accountniveau kan die locatie uit het hele account halen. Campagnes die al aan een andere locatiegroep hangen, vallen bovendien buiten 'alle locaties'. Het filteren op bedrijfsnaam is expliciet beschreven (exacte match) en je kunt maximaal drie labels combineren met OR-logica. Dit is een samenvatting van een vakbericht over de documentatie; de helppagina zelf is niet geraadpleegd."
+    ],
+    "why": "Controleer bij klanten met meerdere vestigingen (lokale campagnes, locatie-assets) hoe de locatiebron is gekoppeld, en verwijder geen locaties uit een accountbrede groep zonder te checken welke campagnes er afhankelijk van zijn.",
+    "sources": [
+      {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-updates-location-groups-gbp-link-filtering-42700.html"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Meta",
+      "items": [
+        {
+          "title": "Meta Ads Manager: kantooruren bij leadcampagnes, labels en meerdere advertenties tegelijk",
+          "summary": "Volgens een nieuwsbriefoverzicht van 17 december kun je bij leadgeneratiecampagnes bedrijfsuren toevoegen, campagnes en advertentiesets labelen, meerdere advertenties tegelijk maken en aangepaste conversies opzetten op basis van automatisch herkende pagina- en productinformatie. De bron is een secundair overzicht; Meta's eigen aankondiging is niet geraadpleegd.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Shareable TLDR", "url": "https://shareabletldr.substack.com/p/december-17-the-latest-social-media"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TikTok, LinkedIn & overig social",
+      "items": [
+        {
+          "title": "LinkedIn: Company Engagement-segmenten en Nurture Audience (bèta) in Campaign Manager",
+          "summary": "LinkedIn zou op 10 december twee doelgroepopties hebben aangekondigd: segmenten op basis van bedrijfsbetrokkenheid (ABM) en een Nurture Audience die betrokken mensen bundelt en via een CRM-koppeling conversies volgt. Nurture Audience zit in bèta, heeft volgens de bron minimaal 300 gematchte leden nodig en werkt het best met audience expansion uitgeschakeld. Dit rust op één vakbericht; LinkedIns eigen aankondiging is niet bevestigd.",
+          "impact": "middel",
+          "sources": [
+            {"name": "Relevant Audience", "url": "https://www.relevantaudience.com/social-media-marketing/linkedin-company-engagement-segments-nurture-audience-2026/"},
+            {"name": "Shareable TLDR", "url": "https://shareabletldr.substack.com/p/december-17-the-latest-social-media"}
+          ]
+        },
+        {
+          "title": "Roblox test video-advertenties die spelen tijdens het laden van gratis mobiele games",
+          "summary": "Sinds 15 december krijgt een klein deel van de mobiele gebruikers korte merkvideo's te zien die na 5 seconden over te slaan zijn. Er is nog geen verkoopkanaal, prijs of land genoemd; rapportage voor makers volgt medio januari 2027 en uitbreiding naar games die technische aanpassing nodig hebben op 15 februari 2027.",
+          "impact": "laag",
+          "sources": [
+            {"name": "PPC Land", "url": "https://ppc.land/ads-now-play-before-free-roblox-mobile-games-skippable-after-5-seconds/"}
+          ]
+        },
+        {
+          "title": "Snap hanteert maximumbiedingen per valuta in de Marketing API",
+          "summary": "Snap stelt in de Marketing API een bovengrens voor biedingen in, die per valuta verschilt (19 valuta's), bijvoorbeeld $5.000. Alleen relevant voor wie biedingen via de API automatisch instelt. Gebaseerd op de kop en samenvatting van PPC Land; het artikel zelf is niet gelezen.",
+          "impact": "laag",
+          "sources": [
+            {"name": "PPC Land", "url": "https://ppc.land/snaps-bid-ceiling-5-000-380-000-rupees-or-1-500-kuwaiti-dinars/"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Privacy & regelgeving",
+      "items": [
+        {
+          "title": "Franse toezichthouder CNIL deelt tienerprivacy-app FantomApp met elf Europese toezichthouders",
+          "summary": "De CNIL deelt haar privacy-app voor tieners met elf andere Europese toezichthouders. Een directe wijziging voor adverteerders is er niet; het past bij de toenemende aandacht voor minderjarigen en leeftijdsregels. Gebaseerd op de samenvatting van PPC Land.",
+          "impact": "laag",
+          "sources": [
+            {"name": "PPC Land", "url": "https://ppc.land/cnils-teen-privacy-app-fantomapp-heads-to-11-more-european-regulators/"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nederland",
+      "items": [
+        {
+          "title": "ChatGPT Ads is live in Nederland, maar de eerste cijfers zijn mager",
+          "summary": "Emerce meldt dat ChatGPT Ads in Nederland beschikbaar is en dat een ChatGPT-pixel al bij zo'n 11% van de bedrijven in de Martech Benchmark staat. Een koppen-samenvatting noemt ook dat retailers tijdens Black Week ongeveer 82 cent omzet per bestede euro haalden. Alleen koppen en zoekfragmenten zijn gezien, de artikelen zelf niet.",
+          "impact": "middel",
+          "sources": [
+            {"name": "Emerce", "url": "https://www.emerce.nl/"}
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Google laat Japanse online apotheken bieden op zoekwoorden voor receptgeneesmiddelen", "source": "PPC Land", "url": "https://ppc.land/google-to-let-japans-online-pharmacies-bid-on-prescription-drug-keywords/"},
+    {"title": "Merchant Center: automatische beeldverbeteringen staan uit tot 14 januari", "source": "PPC Land", "url": "https://ppc.land/off-by-default-until-january-14-google-retouches-some-product-photos/"},
+    {"title": "Lithia Motors betaalt $4,2 miljoen om autoadvertenties die dealeropslagen verborgen", "source": "PPC Land", "url": "https://ppc.land/lithia-motors-to-pay-4-2m-over-car-ads-that-hid-dealer-markups/"}
+  ],
+  "actions": [
+    "Controleer bij klanten met meerdere vestigingen de koppeling van de locatiebron en welke campagnes aan locatiegroepen hangen.",
+    "Test of een LinkedIn-klant in aanmerking komt voor Company Engagement-segmenten of de Nurture Audience-bèta."
+  ]
+}
