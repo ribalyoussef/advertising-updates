@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-20",
+  "lead": {
+    "kicker": "Markt · Mediabudgetten 2027",
+    "title": "WARC: sociale media nemen ruim de helft van de nieuwe advertentie-uitgaven voor hun rekening, maar de groei vlakt af in 2027",
+    "summary": [
+      "WARC Media verhoogde op 14 december de prognose voor 2026: de wereldwijde advertentie-uitgaven groeien 12,5% tot $1,35 biljoen. Sociale media groeien volgens die prognose 23,9% tot $403,5 miljard, wat volgens PPC Land iets meer dan de helft van alle nieuwe uitgaven is.",
+      "Voor 2027 verwacht WARC een lagere groei van 7,9% (markt $1,46 biljoen, social $464,2 miljard) en voor 2028 8,3%. De VS is met 36,1% van de uitgaven de grootste markt. Dit is een samenvatting van het PPC Land-artikel over de WARC-cijfers; het WARC-rapport zelf is niet geraadpleegd."
+    ],
+    "why": "Handig houvast voor de budgetgesprekken over 2027: social blijft de groeimotor, maar de markt als geheel groeit trager, dus verwacht stijgende concurrentie om dezelfde aandacht en let op efficiëntie.",
+    "sources": [
+      {"name": "PPC Land", "url": "https://ppc.land/half-the-ad-markets-new-money-goes-to-social-media-warc-figures-show/"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "TikTok, LinkedIn & overig social",
+      "items": [
+        {
+          "title": "TikTok Next 2027: 'Discovery Sets the Direction'",
+          "summary": "TikTok publiceerde op 10 december zijn zevende jaarlijkse trendvoorspelling voor adverteerders. Het adviseert merken verhalen te maken die blijven hangen in plaats van korte viralmomenten na te jagen, en koppelt drie trendkrachten aan eigen advertentieproducten. PPC Land merkt op dat de cases (e.l.f., Nesquik, Air Arabia) alleen bereik en weergaven noemen, geen omzet of uitgaven.",
+          "impact": "laag",
+          "sources": [
+            {"name": "PPC Land", "url": "https://ppc.land/three-seconds-of-fame-is-over-tiktok-tells-brands-in-its-2027-forecast/"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "OpenAI lanceert ChatGPT for Marketing",
+          "summary": "Teams uploaden merkrichtlijnen, templates, doelgroepen en eerder werk om een merkprofiel te maken, waarna ChatGPT onderzoek, briefings, kanaalplannen en bewerkbare creatives levert. Er zijn koppelingen met bijna 50 tools, waaronder Adobe, Canva, HubSpot, Salesforce en Shopify. Het is beschikbaar voor Plus, Pro, Business, Enterprise en Edu, niet voor Go of Free.",
+          "impact": "laag",
+          "sources": [
+            {"name": "PPC Land", "url": "https://ppc.land/openai-takes-chatgpt-into-marketing-as-anthropic-exposes-390-army-job-ads/"}
+          ]
+        },
+        {
+          "title": "Google toont inlogpagina bij zoekresultaten vanaf pagina 4; rank-trackers raken data kwijt",
+          "summary": "Sinds 16 december krijgen uitgelogde gebruikers vanaf resultaatpagina 4 een inlogscherm (de eerdere editie meldde pagina 3). AccuRanker toont voor positie 31 tot 100 de gegevens van de laatste volledige meting en Semrush pauzeerde zijn Organic Research-data. Let op: de bronnen spreken elkaar tegen over de precieze grens (pagina 3 of 4), dus controleer je eigen tool.",
+          "impact": "middel",
+          "sources": [
+            {"name": "PPC Land", "url": "https://ppc.land/applovin-bids-1-5bn-for-criteo-as-google-walls-off-search-results-past-30/"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Privacy & regelgeving",
+      "items": [
+        {
+          "title": "Amazon Ads: AI-gegenereerde personen of stemmen vereisen een label in Californië vanaf 1 januari",
+          "summary": "Voor advertenties met AI-gegenereerde personen of stemmen aan kijkers in New York (sinds 9 juni 2026) en Californië (vanaf 1 januari 2027) moet dit worden vermeld. Amazon labelt zijn eigen AI-assets automatisch; voor elders gemaakte of bewerkte assets vink je een vakje aan bij het uploaden. Bij advertenties via externe adservers moet de vermelding in de creative zelf staan. Dit geldt voor Amerikaanse kijkers, relevant voor klanten met US-campagnes.",
+          "impact": "laag",
+          "sources": [
+            {"name": "PPC Land", "url": "https://ppc.land/amazon-ads-with-ai-made-people-need-a-california-label-from-january-1/"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nederland",
+      "items": [
+        {
+          "title": "Black Friday: groter deel van het campagnebudget naar Facebook en Instagram, Google blijft grootste kanaal",
+          "summary": "Adformatie meldt dat een groter deel van het budget voor Black Friday naar Meta ging, terwijl Google het grootste kanaal bleef. Alleen de koppen uit zoekresultaten zijn gezien; het artikel zelf is niet gelezen en cijfers ontbreken daarom.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Adformatie", "url": "https://www.adformatie.nl/nieuws"}
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "AppLovin biedt $1,5 miljard op Criteo; aandeelhoudersstemming op 29 december", "source": "PPC Land", "url": "https://ppc.land/applovin-bids-1-5bn-for-criteo-as-google-walls-off-search-results-past-30/"},
+    {"title": "Amerikaanse toezichthouders willen dat 'acqui-hires' met techlicenties als fusie worden gemeld", "source": "PPC Land", "url": "https://ppc.land/hire-the-team-license-the-tech-ftc-and-doj-want-a-merger-filing/"},
+    {"title": "Zweedse privacytoezichthouder onderzoekt verbod op slimme brillen op bepaalde plekken", "source": "PPC Land", "url": "https://ppc.land/not-on-the-playground-swedens-privacy-regulator-eyes-a-smart-glasses-ban/"}
+  ],
+  "actions": [
+    "Controleer of je rank-tracking-tool nog posities voorbij 30 rapporteert en pas rapportages aan als dat niet meer zo is.",
+    "Gebruik de WARC-cijfers (social +23,9% in 2026, markt +7,9% in 2027) als achtergrond bij budgetgesprekken voor 2027."
+  ]
+}
