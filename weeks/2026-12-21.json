@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-21",
+  "lead": {
+    "kicker": "Merchant Center · Beeldverbeteringen",
+    "title": "Merchant Center zet op 14 januari automatische beeldverbeteringen aan: check je productafbeeldingen",
+    "summary": [
+      "Sommige merchants krijgen bericht dat Google vanaf 14 januari 2027 automatische verbeteringen toepast op in aanmerking komende afbeeldingen met lage resolutie. Welke verbeteringen precies, en of ze uit te zetten zijn, is in de bron niet uitgewerkt.",
+      "Samen met de RSA-wijziging (callout, sitenaam of URL als kop), het ChatGPT-Ads-nieuws en de aangekondigde januari-updates zet Google de komende weken meer automatisering in accounts aan."
+    ],
+    "why": "Controleer deze week bij webshopklanten of automatische beeldverbeteringen passen bij de merkuitstraling en zet ze zo nodig uit in Merchant Center vóór 14 januari.",
+    "sources": [
+      {
+        "name": "Search Engine Roundtable",
+        "url": "https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Shopping-advertenties in Italië tijdelijk uit Google (16 december)",
+          "summary": "Google haalde op 16 december Shopping-, CSS-Shopping- en lokale voorraadadvertenties in Italië tijdelijk weg na een aanvraag voor een voorlopig bevel. Controleer budgetverschuivingen bij klanten met Italiaanse verkoop.",
+          "impact": "hoog",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-shopping-ads-italy-removal-42672.html"
+            }
+          ]
+        },
+        {
+          "title": "RSA's: callout, sitenaam of domein-URL kan als kop dienen",
+          "summary": "Volgens de helpdocumentatie kan maximaal één van die assets als kop fungeren. Pinnen van koppen voorkomt het, met mogelijk prestatieverlies. Schwartz weet niet zeker of het werking of alleen documentatie betreft.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html"
+            }
+          ]
+        },
+        {
+          "title": "Vier AI Max-updates worden uitgerold",
+          "summary": "Google rolt deze week vier AI Max-updates uit.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html"
+            }
+          ]
+        },
+        {
+          "title": "Locatiebron koppelen op accountniveau en voorzichtig met het verwijderen van locaties",
+          "summary": "Google werkte de documentatie over locatiegroepen en filtering van de GBP-koppeling bij: koppel de locatiebron op accountniveau en let op bij verwijderen van locaties.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-ads-updates-location-groups-gbp-link-filtering-42700.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Meta",
+      "items": [
+        {
+          "title": "Meta schakelt automatische Pixel-events in tenzij je afmeldt",
+          "summary": "Volgens een Meta-helppagina en verzamelsites gaan automatische events voor bestaande Pixels na 30 dagen aan, tenzij je afmeldt. Geen officiële aankondiging gezien; controleer in Events Manager.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Meta Help Center",
+              "url": "https://www.facebook.com/business/help/1292598407460746"
+            }
+          ]
+        },
+        {
+          "title": "Storing in Ads Manager en Marketing API (13-14 december)",
+          "summary": "Ads Manager en Marketing API waren circa 3 uur 40 niet beschikbaar; levering van lopende advertenties leek niet geraakt (één bron).",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "Meta Status",
+              "url": "https://metastatus.com/ads-manager"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TikTok, LinkedIn & overig social",
+      "items": [
+        {
+          "title": "LinkedIn: Company Engagement-segmenten en Nurture Audience (bèta)",
+          "summary": "Nieuwe doelgroepopties in Campaign Manager; test of klanten in aanmerking komen.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Relevant Audience",
+              "url": "https://www.relevantaudience.com/social-media-marketing/linkedin-company-engagement-segments-nurture-audience-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "Google toont signed-out gebruikers geen zoekresultaten voorbij pagina 3",
+          "summary": "Rank-trackers raken data voorbij positie 30 kwijt; pas rapportages aan.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/applovin-bids-1-5bn-for-criteo-as-google-walls-off-search-results-past-30/"
+            }
+          ]
+        },
+        {
+          "title": "Core update december afgerond, januari-update al aangekondigd",
+          "summary": "De decemberupdate liep van 2 tot 18 december; Google kondigde op 16 december al een core update voor januari 2027 aan, zonder exacte datum.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-december-2026-core-update-done-42784.html"
+            },
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Privacy & regelgeving",
+      "items": [
+        {
+          "title": "Safari 27.3 versoepelt de 7-dagenlimiet voor Google-subdomeincookies",
+          "summary": "Alleen voor google.com-subdomeinen; andere trackingsubdomeinen blijven beperkt.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/safari-27-3-lifts-a-7-day-cookie-cap-for-google-com-subdomains/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nederland",
+      "items": [
+        {
+          "title": "ChatGPT Ads is live in Nederland, maar de eerste cijfers zijn mager",
+          "summary": "Volgens Emerce realiseerden retailers rond Black Friday 82 cent omzet per geïnvesteerde euro; het kanaal wordt als duur en onbewezen neergezet.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Emerce",
+              "url": "https://www.emerce.nl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dit komt eraan",
+      "items": [
+        {
+          "title": "11 januari: server-side GTM geeft Google-advertentietags het volledige IP-adres",
+          "summary": "Volgens PPC Land geldt dit standaard vanaf 11 januari 2027 voor Google Ads-, DV360-, SA360- en CM360-tags, met afmelden via het Help Centre. Valt buiten deze week; plan de controle nu.",
+          "impact": "hoog",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/google-ad-tags-gain-full-visitor-ip-addresses-in-server-side-gtm-in-2027/"
+            }
+          ]
+        },
+        {
+          "title": "14 januari: Merchant Center past automatisch beeldverbeteringen toe",
+          "summary": "Zie hoofdartikel; beslis voor die datum.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html"
+            }
+          ]
+        },
+        {
+          "title": "Januari 2027: Google verbiedt AI-agents zonder toestemming op advertentieplatformen",
+          "summary": "Volgens The Decoder, zonder exacte dag in januari.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+            }
+          ]
+        },
+        {
+          "title": "1 januari: AI-label voor Amazon Ads in Californië",
+          "summary": "Amazon Ads vereist vanaf 1 januari een label bij AI-gegenereerde personen of stemmen in Californië.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/amazon-ads-with-ai-made-people-need-a-california-label-from-january-1/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "title": "Google Ads toont hoeveel ongeldig verkeer je niet hebt betaald",
+      "source": "PPC Land",
+      "url": "https://ppc.land/google-ads-now-shows-how-much-invalid-traffic-advertisers-did-not-pay-for/"
+    },
+    {
+      "title": "Frankrijk beboet Meta met €275 miljoen over de toelating van advertentieverifiers",
+      "source": "PPC Land",
+      "url": "https://ppc.land/france-fines-meta-eur275m-over-an-ad-checker-as-eu-makes-platforms-repay-scams/"
+    },
+    {
+      "title": "WARC: social neemt ruim de helft van de nieuwe advertentie-uitgaven; groei vlakt af in 2027",
+      "source": "PPC Land",
+      "url": "https://ppc.land/half-the-ad-markets-new-money-goes-to-social-media-warc-figures-show/"
+    },
+    {
+      "title": "Meta: 28 dagen optimalisatievenster voor in-app aankoopwaarde op Android",
+      "source": "IT Brief",
+      "url": "https://itbrief.asia/story/meta-adds-28-day-app-ad-window-for-higher-value-users"
+    }
+  ],
+  "actions": [
+    "Beslis vóór 14 januari per webshopklant of automatische beeldverbeteringen in Merchant Center aan mogen.",
+    "Klanten met server-side GTM: plan vóór 11 januari een check van IP-adres en consent-opzet.",
+    "Inventariseer AI-agents en scripts op Google-advertentieplatformen (verbod vanaf januari).",
+    "Controleer RSA's met strikte tekstregels op ongewenste koppen en pin zo nodig.",
+    "Controleer Meta-Pixels op automatische events (Events Manager).",
+    "Pas rank-tracking aan: data voorbij positie 30 ontbreekt.",
+    "Zet controlepunten voor organisch verkeer rond de januari core update."
+  ]
+}

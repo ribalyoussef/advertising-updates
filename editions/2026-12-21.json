@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-21",
+  "lead": {
+    "kicker": "Google · Beleid & automatisering",
+    "title": "Google verbiedt AI-agents en autonome browsers op zijn advertentieplatformen zonder expliciete toestemming, vanaf januari 2027",
+    "summary": [
+      "Volgens The Decoder (18 december) past Google de sectie 'Prohibited Activities' van zijn Platform Program Policies aan. Vanaf januari 2027 mogen AI-agents en autonome browsers geen geautomatiseerde toegang hebben tot Google-advertentieplatformen om accounts, campagnes of advertentiedata te lezen of te wijzigen, tenzij Google dat uitdrukkelijk toestaat. Genoemd wordt Google Ad Manager; volgens het artikel geldt het breder. Google verwijst naar de officiële API's als alternatief.",
+      "Een exacte ingangsdatum, handhaving en sancties zijn niet bekend. Wij hebben de beleidstekst zelf niet gezien en baseren ons op dit ene artikel; andere sites noemen het soms nog een voorstel."
+    ],
+    "why": "Gebruikt iemand bij ons of bij klanten een AI-agent, browserautomatisering of eigen script om Google Ads, Ad Manager of andere Google-platforms te bedienen? Inventariseer dat deze week en kijk of het kan via de officiële API's. Volg het beleid op de Google-beleidspagina's.",
+    "sources": [
+      {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Server-side GTM: Google-advertentietags krijgen vanaf 11 januari het volledige IP-adres",
+          "summary": "Volgens PPC Land (op basis van een mail van Google, gedeeld op 2 november) beslissen server-side GTM-containers vanaf 11 januari 2027 per tag in plaats van per container over het verbergen van IP-adressen. Tags voor Google Ads, DV360, SA360 en CM360 accepteren dan het volledige IP-adres; Analytics-tags blijven het verbergen. Afmelden kan via een Help Centre-artikel, maar hoe precies is onduidelijk. De plicht om toestemming te regelen blijft bij de adverteerder.",
+          "impact": "hoog",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/google-ad-tags-gain-full-visitor-ip-addresses-in-server-side-gtm-in-2027/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "Google verwijdert Cloud-post waarin staat dat 'veel minder mensen doorklikken naar de bron'",
+          "summary": "Een Google Cloud-blog van 15 december over AI-crawlers stelde dat veel minder mensen doorklikken naar bronnen nu AI-antwoorden content samenvatten. Search Engine Roundtable meldde dat op 20 december; later die avond verdween de post (404). De post gaf geen cijfers en noemde Google Search niet. Google heeft geen reden gegeven. Dit botst met eerdere Google-uitspraken dat klikvolumes stabiel zijn.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/google-pulls-cloud-post-saying-far-fewer-people-click-through-to-sources/"
+            },
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html"
+            }
+          ]
+        },
+        {
+          "title": "Google-core update van december is op 18 december afgerond",
+          "summary": "De update begon op 2 december en was op 18 december om 5:09 uur ET klaar, aldus Search Engine Roundtable. Google maakte de uitrol pas op 16 december bekend. De door Google al aangekondigde core update voor januari 2027 komt daarna.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-december-2026-core-update-done-42784.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Privacy & regelgeving",
+      "items": [
+        {
+          "title": "Amerikaanse senator Wyden dient wetsvoorstel in tegen gerichte advertenties",
+          "summary": "S. 6041 (ingediend 17 december, Booker steunt sinds 18 december) wil advertenties gericht op persoonsgegevens verbieden. De tekst is nog niet gepubliceerd; volgens PPC Land haalt het voorstel de afloop van het Congres op 3 januari vrijwel zeker niet. Het is vooral een signaal voor de volgende zittingsperiode.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/wyden-revives-a-ban-on-targeted-ads-with-17-days-left-in-congress/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [],
+  "actions": [
+    "Inventariseer of AI-agents, browserautomatisering of scripts toegang hebben tot Google-advertentieplatformen en plan een overstap naar officiële API's.",
+    "Klanten met server-side GTM: kijk vóór 11 januari of Google-advertentietags het volledige IP-adres mogen krijgen en of de consent-opzet klopt."
+  ]
+}
