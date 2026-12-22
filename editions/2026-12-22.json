@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-22",
+  "lead": {
+    "kicker": "Search & AI · ChatGPT Ads",
+    "title": "OpenAI past het advertentiebeleid aan: geen ChatGPT-advertenties naast gevoelige gezondheids-, juridische en financiële onderwerpen",
+    "summary": [
+      "Volgens PPC Land (21 december) kijkt OpenAI in versie 1.8 van het beleid naar het onderwerp van het gesprek, ook als de vraag algemeen is en niet persoonlijk. Het gaat om ernstige ziekte, zaken als uitzetting of detentie en ernstige geldproblemen zoals schulden in incasso. Routinevragen, zoals een belastingaangifte, blijven in aanmerking komen. Het artikel noemt Nederland niet; buiten de VS gelden volgens dat artikel strengere regels voor adverteerders in deze categorieën.",
+      "Het is een bijstelling van bestaand beleid en geen nieuwe uitrol. Voor Nederlandse adverteerders blijft de vraag of en wanneer ChatGPT Ads in hun categorie beschikbaar zijn belangrijker dan deze plaatsingsregel."
+    ],
+    "why": "Adverteert een klant in zorg, juridisch of financieel, of overweegt die ChatGPT Ads? Reken erop dat bereik in deze onderwerpen beperkt is en check de actuele OpenAI-voorwaarden voor de Nederlandse markt voordat budget wordt vastgezet.",
+    "sources": [
+      {
+        "name": "PPC Land",
+        "url": "https://ppc.land/openai-bars-ads-beside-debt-and-eviction-talk-even-when-it-isnt-personal/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "Google Analytics: Ask Advisor gebruikt nu Google Trends-data (bèta, alleen Engels)",
+          "summary": "Google kondigde op 21 december aan dat de AI-assistent in Analytics zoekinteresse uit Google Trends kan tonen naast het eigen verkeer. Zo is te zien of een verkeersdaling bij de eigen site hoort of bij de markt. Het is een bèta voor Engelstalige properties; andere talen zijn niet gedateerd. Trends geeft een relatieve index, geen zoekvolumes.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/is-it-just-us-google-analytics-now-checks-with-google-trends/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nederland",
+      "items": [
+        {
+          "title": "ChatGPT Ads leverde rond Black Friday 82 cent omzet per euro op",
+          "summary": "Emerce meldt dat retailers in Black Week 82 cent omzet haalden per geïnvesteerde euro in ChatGPT Ads, dus nog niet rendabel. Dit sluit aan bij de magere eerste cijfers van gisteren. Het was een korte periode en het artikel zelf hebben wij niet kunnen openen; we baseren ons op een zoekresultaat.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "Emerce",
+              "url": "https://www.emerce.nl/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "title": "Samsung stopt zijn nieuws-app en verwijst 3,3 miljoen Britse lezers naar Google",
+      "source": "PPC Land",
+      "url": "https://ppc.land/samsung-kills-its-news-app-and-points-3-3m-uk-readers-to-google/"
+    }
+  ],
+  "actions": [
+    "Inventariseer of AI-agents, browserautomatisering of scripts toegang hebben tot Google-advertentieplatformen en plan een overstap naar officiële API's.",
+    "Klanten met server-side GTM: kijk vóór 11 januari of Google-advertentietags het volledige IP-adres mogen krijgen en of de consent-opzet klopt."
+  ]
+}
