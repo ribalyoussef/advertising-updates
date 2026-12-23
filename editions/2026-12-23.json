@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-23",
+  "lead": {
+    "kicker": "Privacy & regelgeving · Cookies en tracking",
+    "title": "Duitse hoogste rechter: voor tracking-cookies is toestemming de enige basis, ook voor het bedrijf dat de code levert",
+    "summary": [
+      "Volgens PPC Land deed het Bundesgerichtshof (zaak I ZR 5/26) op 17 december uitspraak en verscheen de volledige motivering op 22 december. Het opslaan of uitlezen van informatie op het apparaat van een bezoeker vraagt toestemming, tenzij een van twee beperkte uitzonderingen geldt. Dat geldt ook voor geanonimiseerde bezoekerstelling. Gerechtvaardigd belang onder de AVG kan toestemming hier niet vervangen. Wie toestemming claimt, moet die kunnen aantonen, en ook de leverancier van de trackingcode valt onder de regel.",
+      "De zaak ging over een analytics-aanbieder; adverteerders zijn geen partij. De uitspraak is bovendien terugverwezen naar het hof in Frankfurt, omdat niet vaststond waar de cookies voor dienden en wie de controle had. Conversie- en remarketingtags van advertentieplatforms werken echter op dezelfde manier op de site van de adverteerder. De uitspraak is Duits recht en geen Nederlandse jurisprudentie, maar sluit aan bij de lijn van de ePrivacy-regels die ook hier gelden."
+    ],
+    "why": "Controleer bij klanten of tags (Google Ads, Meta, TikTok, LinkedIn) pas afgaan na toestemming en of Consent Mode-signalen kloppen. Server-side tagging haalt de toestemmingsplicht volgens het artikel niet weg. Leg per klant vast hoe toestemming wordt bewezen.",
+    "sources": [
+      {"name": "PPC Land", "url": "https://ppc.land/germanys-cookie-ruling-leaves-advertisers-one-basis-for-tracking-consent"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Dynamische callouts kunnen nu als kop in Google-zoekadvertenties verschijnen",
+          "summary": "Volgens de helppagina van Google kunnen dynamische callouts (korte zinnen die Google van je landingspagina haalt) in Kop 1, 2 of 3 staan als Google AI daar betere prestaties verwacht. Je kunt ze niet zelf aanmaken of bewerken, wel pauzeren of verwijderen via Assets (filter 'Google AI') of uitschakelen in de automatische asset-instellingen, wat Google afraadt. Vastzetten van eigen koppen voorkomt vervanging. PPC Land kon niet vaststellen wanneer de wijziging live ging.",
+          "impact": "middel",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/the-line-under-a-google-ad-can-now-be-promoted-to-headline/"}]
+        },
+        {
+          "title": "Nieuwe kolom 'New branded searches' voor YouTube en Demand Gen (alleen allowlist)",
+          "summary": "De kolom telt merkzoekopdrachten van mensen die een advertentie zagen en de afgelopen 53 dagen niet naar het merk zochten. Toegang loopt via allowlist en merkkoppeling bij een Google-vertegenwoordiger. De kolom is alleen voor rapportage en niet te gebruiken voor biedingen; dezelfde persoon kan meerdere keren als 'nieuw' tellen.",
+          "impact": "laag",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/google-ads-will-call-a-brand-search-new-again-after-53-days/"}]
+        }
+      ]
+    },
+    {
+      "name": "Meta",
+      "items": [
+        {
+          "title": "Meta test 'Match more events to your customers': koppeling tot 90 dagen",
+          "summary": "Volgens Social Media Today (op basis van Jon Loomer) zien sommige adverteerders een optie in Events Manager waarmee latere events, zoals ViewContent, tot 90 dagen na een eerder bezoek aan dezelfde klant gekoppeld worden, mits de gegevens in de cookie van dezelfde browser staan. Of dit naar alle adverteerders uitrolt is niet bekend. Houd rekening met de toestemmingsvereisten uit onze lead.",
+          "impact": "laag",
+          "sources": [{"name": "Social Media Today", "url": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/"}]
+        },
+        {
+          "title": "Meta Muse gaat interesses delen met Facebook en Instagram voor advertentietargeting",
+          "summary": "Axios meldt (via Social Media Today) dat de optie 'Interests' in Muse een samenvatting van interesses en winkelvoorkeuren deelt, standaard aan voor nieuwe Muse-gebruikers met andere Meta-profielen. Meta gebruikt Muse-gesprekken niet vóór 31 maart 2027 voor advertentiepersonalisatie. Of dit in de EU geldt, is niet bevestigd.",
+          "impact": "laag",
+          "sources": [{"name": "Social Media Today", "url": "https://www.socialmediatoday.com/news/meta-will-scan-muse-interactions-for-ad-targeting-data/886651/"}]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "WSJ: Google test nieuwe advertentieformaten in AI Overviews en AI Mode",
+          "summary": "Volgens documenten waar het Wall Street Journal over schrijft (samengevat door Search Engine Roundtable) test Google plaatsing, tekstformaten en productcarrousels in AI-antwoorden, om dalende klikratio's op te vangen. Een vertrouwelijke test 'Intentional Discovery' zou een gesponsorde sectie met uitleg van Gemini toevoegen; er is geen startdatum. Ook komen tests met view-through credit en vergelijking van prestaties in AI-zoeken met gewoon zoeken. Het gaat om uitgelekte plannen, niet om een aankondiging.",
+          "impact": "middel",
+          "sources": [{"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html"}]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Google overweegt negatieve zoekwoordlijsten op accountniveau voor Performance Max met pay-per-lead-doelen", "source": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html"},
+    {"title": "Google Ads schrapt 'altijd' uit de belofte over heractiveren van geannuleerde accounts", "source": "PPC Land", "url": "https://ppc.land/google-ads-deletes-always-from-its-promise-on-canceled-accounts/"},
+    {"title": "Google beperkt autonome AI-agents tot DV360 en verwijst naar officiële toegang", "source": "PPC Land", "url": "https://ppc.land/google-to-ai-agents-hands-off-dv360-use-the-service-entrance/"}
+  ],
+  "actions": [
+    "Controleer bij klanten of conversie- en remarketingtags pas na toestemming laden en leg vast hoe toestemming wordt bewezen.",
+    "Bekijk in Google-zoekcampagnes of dynamische callouts als kop verschijnen en besluit per klant of verwijderen of vastzetten nodig is."
+  ]
+}
