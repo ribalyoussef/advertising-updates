@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-24",
+  "lead": {
+    "kicker": "Google Ads · Smart campaigns",
+    "title": "Google meldt op zijn helppagina's dat Smart campaigns 'zijn geüpgraded naar Performance Max'",
+    "summary": [
+      "Volgens PPC Land (23 december) staat op de Google Ads-helppagina over Smart campaigns nu de zin dat die campagnes zijn geüpgraded naar Performance Max. Nieuwe campagnes worden naar Performance Max geleid. Bestaande Smart campaigns kunnen nog beheerd worden; Google noemt geen einddatum en zegt niet of ze automatisch worden omgezet. De pagina heeft geen wijzigingsdatum en de nieuwe tekst stond op 14 van de 16 gecontroleerde Engelstalige pagina's; sommige andere versies tonen nog de oude tekst.",
+      "Het past in een lijn die al liep: sinds 23 september 2026 kunnen via de Google Ads API geen nieuwe Smart campaigns meer worden aangemaakt. Voor ontwikkelaars noemt het artikel de methode GeneratePMaxDraftCampaign (API v25 of hoger), waarmee je een Performance Max-concept uit een Smart campaign bouwt. Locaties uit het bedrijfsprofiel en bestaande afbeeldingen gaan daarbij nog niet mee."
+    ],
+    "why": "Inventariseer deze week welke klanten nog Smart campaigns draaien. Nu is er geen directe actie nodig, maar plan een gecontroleerde overstap naar Performance Max met werkende conversiemeting en eigen beeldmateriaal, voordat Google dit zelf doorvoert.",
+    "sources": [
+      {"name": "PPC Land", "url": "https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/"},
+      {"name": "Google Ads Help", "url": "https://support.google.com/google-ads/answer/7457632"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Google verbiedt AI-agents in DV360 en andere Google Marketing Platform-tools vanaf januari 2027",
+          "summary": "Volgens PPC Land meldt Google adverteerders dat in januari 2027 (geen dag genoemd) 'ongeautoriseerde autonome browsertoegang' tot DV360 verboden wordt. Dat geldt ook voor AI-agents, cloud-VM's en eigen scripts die inloggen op de interface, en volgens het artikel ook voor Campaign Manager 360, Search Ads 360, Ad Manager en Authorized Buyers, maar niet voor Google Ads. Google verwijst naar de DV360 API. Dit sluit aan op ons item van 21 december.",
+          "impact": "middel",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/google-bars-ai-agents-from-dv360-as-it-tests-ads-inside-its-ai-answers/"}]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "Merchant Center voor bureaus krijgt rapport met share of voice in AI-zoeken",
+          "summary": "Volgens PPC Land (op basis van een Google-helppagina zonder datum) tonen bureaus per klant het aandeel in AI Mode en AI Overviews ten opzichte van het gemiddelde van concurrenten. Het gaat om organisch verkeer, per categorie, gebaseerd op vertoningen, in het Engels en alleen in de VS, Canada, Australië, India en Nieuw-Zeeland. Je kunt de concurrentiegroep niet zelf kiezen. Voor Nederland is dit dus niet beschikbaar.",
+          "impact": "laag",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/google-shows-agencies-which-clients-trail-rivals-in-ai-search/"}]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Google Ads breidt de AI-lokalisatietool voor campagnes uit naar meer talen (Search Engine Roundtable, dagoverzicht 23 december)", "source": "Search Engine Roundtable", "url": "https://seroundtable.com/recap-12-23-2026-42841.html"}
+  ],
+  "actions": [
+    "Maak een lijst van klanten met Smart campaigns en bepaal per klant wanneer de overstap naar Performance Max past.",
+    "Controleer of er AI-agents of scripts worden gebruikt om DV360, CM360 of SA360 te bedienen en kijk naar de API als alternatief.",
+    "Controleer bij klanten of tags pas na toestemming afgaan (zie de editie van 23 december)."
+  ]
+}
