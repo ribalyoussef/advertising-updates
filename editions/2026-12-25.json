@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-25",
+  "lead": {
+    "kicker": "Privacy & regelgeving · Nederland",
+    "title": "Autoriteit Persoonsgegevens: een leverancier die klantdata voor eigen doelen gebruikt, wordt zelf verwerkingsverantwoordelijke",
+    "summary": [
+      "PPC Land (24 december) bespreekt de richtlijn van de Autoriteit Persoonsgegevens over verwerkingsverantwoordelijken en verwerkers. De kern: wie persoonsgegevens van een klant gebruikt voor eigen doelen of buiten de instructies van de klant om, is voor dat gebruik zelf verwerkingsverantwoordelijke, wat het contract ook zegt. De feitelijke situatie is doorslaggevend, en de rol wordt per activiteit beoordeeld. Een cloud- of e-mailplatform kan dus verwerker zijn voor opslag en verwerkingsverantwoordelijke voor eigen analyse of marketing.",
+      "Dit is geen nieuwe regel: de Nederlandse pagina van de AP is voor het laatst bijgewerkt op 11 november 2025. Het artikel brengt hem wel in verband met adverteerders, bureaus en adtech, met als voorbeelden de boete van de Franse CNIL aan Optimove (1 miljoen euro, december 2025) en de Poolse boete aan McDonald's Polska (circa 3,89 miljoen euro). Voor overtredingen van de verwerkersverplichtingen kan de boete oplopen tot 10 miljoen euro of 2% van de wereldwijde omzet."
+    ],
+    "why": "Controleer bij de tools waar we klantlijsten en campagnedata in laden (CRM, e-mail, analytics, CDP, offline conversie-uploads) of de leverancier die data ook voor eigen productverbetering of marketing gebruikt, en of de verwerkersovereenkomsten dat uitsluiten. Leg bevindingen vast per klant.",
+    "sources": [
+      {"name": "PPC Land", "url": "https://ppc.land/vendors-that-reuse-client-data-lose-their-cover-dutch-watchdog-says/"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Google Ads: opgezegde accounts zijn mogelijk niet meer te heractiveren",
+          "summary": "Google heeft de helppagina over het heractiveren van opgezegde accounts aangepast. De zin dat je altijd kunt heractiveren is vervangen: gebruikers met beheerderstoegang kunnen heractiveren, maar bij langdurig opgezegde accounts is die optie mogelijk niet meer beschikbaar. Search Engine Roundtable meldt dat Google accounts die zes maanden inactief zijn ook kan verwijderen.",
+          "impact": "laag",
+          "sources": [{"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-canceled-accounts-may-not-be-able-to-be-reactivated-42815.html"}]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "Google test uitgebreidere advertentiebeschrijvingen in AI Overviews",
+          "summary": "Volgens Search Engine Roundtable (24 december) toont Google in een test boven de advertenties in AI Overviews een inleidende zin en opsommingstekens, met daaronder drie advertenties met link en beschrijving van één regel. Dat format was al in AI Mode te zien. Het gaat om een test zonder officiële aankondiging. Schwartz vermoedt een link met de eerder gemelde 'Intentional Discovery'-advertenties.",
+          "impact": "middel",
+          "sources": [{"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html"}]
+        },
+        {
+          "title": "Verduidelijking: het AI-agent-verbod geldt niet voor Google Ads zelf",
+          "summary": "Search Engine Roundtable (23 december) bevestigt op basis van mails aan platformpartners dat Google in januari 2027 het beleid aanpast voor Ad Manager, Search Ads 360, DV360, Campaign Manager 360 en Authorized Buyers. Google Ads valt er niet onder en heeft zelf een MCP-server. Dit sluit aan op onze items van 21 en 24 december.",
+          "impact": "laag",
+          "sources": [{"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html"}]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Google Ads-console in de browser ondersteunt nu dark mode (Search Engine Roundtable)", "source": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-dark-mode-42845.html"},
+    {"title": "OpenAI legt uit hoe ChatGPT Search webresultaten rangschikt met personalisatie (Search Engine Roundtable)", "source": "Search Engine Roundtable", "url": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html"}
+  ],
+  "actions": [
+    "Controleer bij tools met klantdata of de leverancier die data voor eigen doelen gebruikt en of de verwerkersovereenkomst dat uitsluit.",
+    "Houd bij klanten met AI Overviews-gevoelige zoektermen in de gaten of er nieuwe advertentieformaten in AI-antwoorden verschijnen."
+  ]
+}
