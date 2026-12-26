@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-26",
+  "lead": {
+    "kicker": "Privacy & regelgeving · Aanbiedingen",
+    "title": "Puffy schikt voor circa 1,9 miljoen dollar over 'tijdelijke' kortingen die nooit eindigden",
+    "summary": [
+      "PPC Land (25 december) bespreekt de schikking in een class action tegen de Amerikaanse matrassenverkoper Puffy. De klacht stelt dat de 'limited-time'-kortingen er altijd waren, dat countdown-timers steeds opnieuw begonnen en dat de doorgestreepte adviesprijs geen echte vorige prijs was. Gearchiveerde webpagina's lieten in alle 63 onderzochte screenshots een sitewide korting zien. Puffy ontkent wangedrag.",
+      "Kopers krijgen 110 dollar per kwalificerende bestelling, in geld of tegoed: 17.467 bestellingen, samen circa 1,92 miljoen dollar. Het gaat om een privaat proces in Californië (San Diego Superior Court), zonder toezichthouder. De schikking verplicht Puffy niet om de prijsweergave aan te passen. De claimdeadline is 5 januari 2027 en de zitting voor definitieve goedkeuring is op 19 februari 2027."
+    ],
+    "why": "Het is een Amerikaanse zaak, maar de les geldt ook voor onze klanten met actiecampagnes: laat countdowns en 'tijdelijk'-claims alleen lopen als de actie echt eindigt, en laat de doorgestreepte prijs een prijs zijn die echt gehanteerd is. Check dit bij lopende aanbiedingen in advertenties en op landingspagina's, ook nu de jaarwisseling- en januarikoopjes eraan komen.",
+    "sources": [
+      {"name": "PPC Land", "url": "https://ppc.land/puffy-faces-2-5m-bill-over-mattress-sales-that-allegedly-never-ended/"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Meta",
+      "items": [
+        {
+          "title": "Rechter laat rechtszaak over Meta's claims over de aanpak van scam-advertenties doorgaan",
+          "summary": "Volgens PPC Land wees een rechter in Washington D.C. op 21 december het verzoek van Meta af om de zaak van de Consumer Federation of America te seponeren. De organisatie stelt dat Meta gebruikers misleidt over hoe hard het scam-advertenties bestrijdt. Sectie 230 is volgens de rechter niet van toepassing, omdat het om Meta's eigen uitspraken gaat. Het is nog niet bewezen; de zaak mag alleen verder.",
+          "impact": "laag",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/judge-lets-consumer-group-sue-meta-over-its-claims-that-it-fights-scam-ads/"}]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Zoeknieuws-recap: verwijderde Google-blogpost over doorklikratio's in AI-zoeken en nieuwe AI-advertentieformaten (Search Engine Roundtable)", "source": "Search Engine Roundtable", "url": "https://www.seroundtable.com/video-12-25-2026-42849.html"}
+  ],
+  "actions": [
+    "Controleer lopende acties en countdown-timers bij klanten: eindigt de actie echt en is de doorgestreepte prijs een echte vorige prijs?"
+  ]
+}
