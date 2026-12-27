@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-27",
+  "lead": {
+    "kicker": "Google Ads · Gemini",
+    "title": "Google publiceert helppagina voor de Google Ads-app in Gemini: campagnes beheren via chat",
+    "summary": [
+      "Volgens Adriaan Dekker (26 december) heeft Google een helppagina gepubliceerd voor de 'connected app' van Google Ads in Gemini. Gebruikers kunnen daarin prestaties bekijken, problemen onderzoeken en campagnes aanpassen via een gesprek. Wijzigingen gaan pas live nadat de gebruiker ze in de chat bevestigt, en elke wijziging is terug te zien in Google Ads.",
+      "Vereist zijn een persoonlijk Google-account, toegang via desktop of mobiel web en de instelling Keep Activity. Voor bureaus kunnen beperkingen gelden bij bepaalde accounttypen. Welke campagnetypen en acties volledig worden ondersteund staat niet duidelijk in het bericht; wij hebben de helppagina zelf niet kunnen openen, dus dit is op basis van één secundaire bron."
+    ],
+    "why": "Nog geen actie nodig, maar bepaal alvast een standpunt: mogen collega's klantaccounts via Gemini aanpassen? Let op toegang, goedkeuringsproces en wijzigingshistorie, en test eerst op een eigen of testaccount.",
+    "sources": [
+      {"name": "Adriaan Dekker", "url": "https://adriaan-dekker.nl/you-can-now-manage-google-ads-campaigns-by-chatting-with-gemini"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Meta",
+      "items": [
+        {
+          "title": "Meta zet 'automatic events' aan voor sommige bestaande Pixels tenzij je binnen 30 dagen opt-out",
+          "summary": "Adverteerders melden sinds half december een melding dat automatische events worden ingeschakeld voor bestaande Pixels, in beperkte gevallen zoals bij een upgrade van de oude instelling 'Track events automatically without code'. Automatische events bevatten geen parameters (een Purchase heeft dus geen waarde of valuta) en kunnen bestaande conversies dubbel tellen. De bronnen zijn adverteerdersblogs; Meta's eigen helppagina is alleen indirect geciteerd, dus check de melding in Events Manager voor de exacte datum.",
+          "impact": "middel",
+          "sources": [
+            {"name": "Useryze", "url": "https://www.useryze.com/news/meta-automatic-events-existing-pixels-30-day-notice-opt-out-events-manager"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Google Ads Help: Learning-status bij Smart Bidding duurt maximaal 7 dagen",
+          "summary": "Op Google's helppagina 'About Smart Bidding learning' staat dat de Learning-status nooit langer dan 7 dagen duurt; de campagne draait in die periode gewoon door. Het wordt getriggerd door grote structurele wijzigingen, niet door aanpassingen aan budget, target, creatives of targeting. Wanneer de pagina is herschreven is onduidelijk: bronnen spreken elkaar tegen over de datum.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Google Ads Help", "url": "https://support.google.com/google-ads/answer/13020501?hl=en-AU"}
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Zoeknieuws-recap: nieuwe AI-advertentieformaten, Discover-enquête over 'te commercieel' (Search Engine Roundtable)", "source": "Search Engine Roundtable", "url": "https://www.seroundtable.com/video-12-25-2026-42849.html"},
+    {"title": "Google Ads-console ondersteunt nu dark mode (Search Engine Roundtable)", "source": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-dark-mode-42845.html"},
+    {"title": "Autoriteit-uitspraak: EE-claim 'best network' onderzocht door de ASA (PPC Land)", "source": "PPC Land", "url": "https://ppc.land/ee-sold-5g-on-the-uks-best-network-the-tests-never-measured-it/"}
+  ],
+  "actions": [
+    "Controleer bij klanten met een Meta Pixel in Events Manager of 'Automatic events' aan staat en kies bewust: opt-out als Purchase en Lead al goed met waarde zijn ingericht.",
+    "Bepaal intern een werkwijze voor het beheren van klantaccounts via de Gemini-app van Google Ads."
+  ]
+}
