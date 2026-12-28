@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-28",
+  "lead": {
+    "kicker": "Google · Meting en IP-adressen",
+    "title": "Plan nu de controle op IP-adressen in server-side tagging en offline conversies",
+    "summary": [
+      "Vanaf 11 januari 2027 beslissen server-side GTM-containers per tag in plaats van per container of IP-adressen worden verborgen; tags voor Google Ads, DV360, SA360 en CM360 krijgen dan standaard het volledige IP-adres (PPC Land, op basis van een mail van Google). Afmelden kan via het Help Centre.",
+      "Ook de offline conversie-uploads krijgen aandacht: Google Ads toont inmiddels een melding 'Fix IP Address Format' voor gehashte, dubbele of anderszins ongeldige IP-adressen. Tegelijk bevestigde het Duitse Bundesgerichtshof dat voor tracking-cookies toestemming de enige rechtsgrond is, en stelt de Autoriteit Persoonsgegevens dat een leverancier die klantdata voor eigen doelen gebruikt zelf verwerkingsverantwoordelijke wordt."
+    ],
+    "why": "Deze week: inventariseer per klant welke server-side containers en offline-importroutes bestaan, beslis per tag of het volledige IP-adres mag worden doorgegeven (afhankelijk van toestemming en verwerkersafspraken), en schoon de IP-kolom in uploads op. Beslis uiterlijk 11 januari.",
+    "sources": [
+      {
+        "name": "PPC Land",
+        "url": "https://ppc.land/google-ad-tags-gain-full-visitor-ip-addresses-in-server-side-gtm-in-2027/"
+      },
+      {
+        "name": "PPC Land",
+        "url": "https://ppc.land/scrambled-ip-addresses-now-set-off-an-alarm-in-google-ads/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Google verbiedt AI-agents op Ad Manager, DV360, SA360 en andere platforms vanaf januari 2027",
+          "summary": "Volgens The Decoder en Search Engine Roundtable past Google in januari het beleid aan voor autonome browsers en AI-agents die inloggen op de interface (geen exacte dag). Google Ads zelf valt er volgens Search Engine Roundtable niet onder.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+            },
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html"
+            }
+          ]
+        },
+        {
+          "title": "Smart campaigns 'zijn geüpgraded naar Performance Max' volgens Google-helppagina's",
+          "summary": "Nieuwe Smart campaigns worden naar Performance Max geleid. Plan een gecontroleerde overstap met werkende conversiemeting.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/"
+            }
+          ]
+        },
+        {
+          "title": "Dynamische callouts kunnen als kop in zoekadvertenties verschijnen",
+          "summary": "Google kan callouts van de landingspagina in Kop 1, 2 of 3 zetten als AI betere prestaties verwacht. Je kunt ze niet zelf aanmaken, wel pauzeren of verwijderen.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/the-line-under-a-google-ad-can-now-be-promoted-to-headline/"
+            }
+          ]
+        },
+        {
+          "title": "Google Ads-app in Gemini: campagnes beheren via chat",
+          "summary": "Een helppagina beschrijft de connected app; wijzigingen gaan pas live na bevestiging in de chat. Op basis van één secundaire bron; bepaal een beleid voor klantaccounts.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "Adriaan Dekker",
+              "url": "https://adriaan-dekker.nl/you-can-now-manage-google-ads-campaigns-by-chatting-with-gemini"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Meta",
+      "items": [
+        {
+          "title": "Meta zet automatic events aan voor sommige bestaande Pixels tenzij je binnen 30 dagen opt-out",
+          "summary": "Automatische events bevatten geen parameters en kunnen conversies dubbel tellen. Check de melding in Events Manager voor de exacte datum.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Useryze",
+              "url": "https://www.useryze.com/news/meta-automatic-events-existing-pixels-30-day-notice-opt-out-events-manager"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "Google test nieuwe advertentieformaten in AI Overviews en AI Mode",
+          "summary": "Volgens het Wall Street Journal (via Search Engine Roundtable) test Google nieuwe posities, tekstformaten en productcarrousels; later bleek ook een uitgebreider beschrijvingsformaat in AI Overviews te draaien.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html"
+            },
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Privacy & regelgeving",
+      "items": [
+        {
+          "title": "Duitse hoogste rechter: voor tracking-cookies is toestemming de enige basis",
+          "summary": "Ook het bedrijf dat de code levert kan worden aangesproken. Controleer of tags pas na toestemming afgaan en of Consent Mode klopt.",
+          "impact": "hoog",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/germanys-cookie-ruling-leaves-advertisers-one-basis-for-tracking-consent"
+            }
+          ]
+        },
+        {
+          "title": "Autoriteit Persoonsgegevens: leverancier die klantdata voor eigen doelen gebruikt, wordt verwerkingsverantwoordelijke",
+          "summary": "Controleer bij tools waar klantlijsten en conversiedata in gaan of de leverancier die data ook voor eigen doelen gebruikt.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/vendors-that-reuse-client-data-lose-their-cover-dutch-watchdog-says/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nederland",
+      "items": [
+        {
+          "title": "ChatGPT Ads: 82 cent omzet per euro rond Black Friday; OpenAI beperkt gevoelige onderwerpen",
+          "summary": "Eerste cijfers (Emerce) zijn mager en komen uit een korte periode. OpenAI sluit advertenties naast gevoelige gezondheids-, juridische en financiële onderwerpen uit.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/openai-bars-ads-beside-debt-and-eviction-talk-even-when-it-isnt-personal/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dit komt eraan",
+      "items": [
+        {
+          "title": "1 januari: AI-label voor Amazon Ads in Californië",
+          "summary": "Amazon Ads vereist vanaf 1 januari een label bij AI-gegenereerde personen of stemmen in Californië.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/amazon-ads-with-ai-made-people-need-a-california-label-from-january-1/"
+            }
+          ]
+        },
+        {
+          "title": "11 januari: server-side GTM geeft Google-advertentietags het volledige IP-adres",
+          "summary": "Valt buiten deze week; plan de controle nu.",
+          "impact": "hoog",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/google-ad-tags-gain-full-visitor-ip-addresses-in-server-side-gtm-in-2027/"
+            }
+          ]
+        },
+        {
+          "title": "14 januari: Merchant Center past automatisch beeldverbeteringen toe",
+          "summary": "Automatische verbetering van afbeeldingen met lage resolutie, met handhaving op 31 januari. Beslis voor 14 januari.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "title": "Microsoft Advertising: advertenties naast Bing AI Overviews en nieuw biedmodel (Adido, secundair)",
+      "source": "Adido Digital",
+      "url": "https://www.adido-digital.co.uk/insights/ppc-news-december-2026/"
+    },
+    {
+      "title": "Rechter laat zaak over Meta's claims over scam-advertenties doorgaan",
+      "source": "PPC Land",
+      "url": "https://ppc.land/judge-lets-consumer-group-sue-meta-over-its-claims-that-it-fights-scam-ads/"
+    }
+  ],
+  "actions": [
+    "Inventariseer server-side GTM-containers en offline-importroutes en beslis voor 11 januari over het volledige IP-adres.",
+    "Controleer cookiebanner, Consent Mode en tagtriggers bij klanten na het Duitse arrest.",
+    "Check Events Manager op de melding over automatic events voor bestaande Pixels.",
+    "Beslis welke klanten Merchant Center-beeldverbeteringen (14 januari) wel of niet willen.",
+    "Inventariseer Smart campaigns en AI-agent/scriptgebruik op Google-platforms."
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-28",
+  "lead": {
+    "kicker": "Google Ads · Offline conversies",
+    "title": "Google Ads waarschuwt nu voor onbruikbare IP-adressen bij offline conversie-uploads",
+    "summary": [
+      "Volgens PPC Land (27 december) toont Google Ads een nieuwe melding 'Fix IP Address Format' als IP-adressen in offline conversie-uploads niet bruikbaar zijn voor attributie. De melding signaleert vier fouten: gehashte adressen, meerdere adressen in één rij, placeholdertekst zoals 'N/A' en extra tekens zoals poortnummers, haakjes, spaties of aanhalingstekens. Hij staat in Data Manager (Connection Quality) en op het tabblad Diagnostics bij de kaart 'Offline Conversion'.",
+      "Google vraagt om onversleutelde IPv4- of IPv6-adressen, één per rij, van het apparaat van de klant. Het IP-adres van je eigen server wordt niet afgekeurd, maar is wel fout; de melding vangt dat dus niet op. GCLID blijft verplicht op conversieactie-niveau en Google raadt een transactie-ID aan. De helppagina is niet gedateerd en de melding was volgens PPC Land op 27 december alleen zichtbaar in de Engelse en Canadees-Engelse versie; wij hebben de helppagina zelf niet gecontroleerd."
+    ],
+    "why": "Gebruiken klanten offline conversie-imports of server-side tagging, controleer dan deze week in Diagnostics of de melding verschijnt en of de IP-kolom schoon is (niet hashen, geen poortnummer, klant-IP en niet server-IP). Dit sluit aan op de wijziging van 11 januari in server-side GTM, waarbij Google-tags het volledige IP-adres krijgen.",
+    "sources": [
+      {
+        "name": "PPC Land",
+        "url": "https://ppc.land/scrambled-ip-addresses-now-set-off-an-alarm-in-google-ads/"
+      },
+      {
+        "name": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/18206965"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "AI-campagnevertaling (bèta) ondersteunt nu 32 doeltalen in plaats van 10",
+          "summary": "De tool kopieert Engelse (VS) Search-campagnes naar andere talen en kreeg 22 talen erbij, onder meer uit Azië, het Midden-Oosten, de Scandinavische landen en Midden- en Oost-Europa. Search Engine Roundtable meldde de uitbreiding op 23 december. De helppagina is niet gedateerd en werkt alleen voor Search; de eerder beloofde Performance Max-ondersteuning staat niet meer op de Engelse pagina.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/googles-ad-translator-learns-22-new-languages-it-still-only-reads-english/"
+            }
+          ]
+        },
+        {
+          "title": "AI Max: vier updates voor beheer, onder meer filters en een waarschuwing over tracking templates",
+          "summary": "Google Ads Liaison Ginny Marvin kondigde op 15 december aan dat je campagnes met AI Max of tekstaanpassing nu kunt filteren, dat er een banner komt die bij final URL expansion de Final URL suffix aanraadt boven een tracking template, dat zoektermen- en assetrapporten linken naar live landingspagina's en dat tekstrichtlijnen sneller doorwerken.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "Search Engine Roundtable",
+              "url": "https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "Search Console: AI-verkeer nu meetbaar in klikken en CTR, maar nog niet per zoekopdracht",
+          "summary": "Volgens PPC Land kreeg Search Console op 1 december klikken en CTR in de AI-rapporten, met groepen van vergelijkbare AI-zoekopdrachten (alleen bij meer dan 100 vertoningen). De API volgt met data vanaf 18 mei 2026 (9 december). Losse zoekopdrachten en het onderscheid tussen AI Overviews en AI Mode ontbreken. Er is niets nieuws voor Google Ads zelf.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "PPC Land",
+              "url": "https://ppc.land/google-ends-2026-with-more-ai-search-data-the-queries-stay-hidden/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Advertising",
+      "items": [
+        {
+          "title": "Microsoft: advertenties naast Bing AI Overviews en een vernieuwd biedmodel",
+          "summary": "Adido Digital (14 december, zonder link naar Microsoft zelf) meldt dat advertenties in alle markten behalve China naast AI Overviews in Bing verschijnen via bestaande campagnes, inclusief Performance Max en AI Max. Ook zou het biedmodel zijn herbouwd ('grootste upgrade in tien jaar') en automatisch worden uitgerold. Microsoft adviseert doelen in stappen van circa 15% aan te passen en ongeveer 30 conversies in 30 dagen af te wachten. Cijfers komen uit Microsofts eigen data; wij hebben geen primaire bron gezien.",
+          "impact": "middel",
+          "sources": [
+            {
+              "name": "Adido Digital",
+              "url": "https://www.adido-digital.co.uk/insights/ppc-news-december-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Privacy & regelgeving",
+      "items": [
+        {
+          "title": "Meta: EU-gebruikers krijgen keuze voor minder gepersonaliseerde advertenties; uitrol onduidelijk",
+          "summary": "Shattered.io (26 december) beschrijft de toezegging die Meta onder de DMA deed: delen van alle data voor volledig gepersonaliseerde advertenties, of minder data voor beperkter gepersonaliseerde advertenties. Het artikel noemt als startmoment 'januari' en vond geen bevestiging van een daadwerkelijke uitrol. Het stuk is een analyse en verwijst naar de Commissie als primaire bron, die wij niet hebben gecontroleerd. Mogelijk effect: kleinere of minder relevante doelgroepen in de EU.",
+          "impact": "laag",
+          "sources": [
+            {
+              "name": "Shattered.io",
+              "url": "https://shattered.io/meta-eu-two-ad-data-choices-less-personalised-ads-dma-dec-26/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "title": "Amazon laat software onderzoeken naar advertentie-effect bestellen",
+      "source": "PPC Land",
+      "url": "https://ppc.land/amazon-lets-software-order-ad-studies-the-measurer-may-be-amazon-itself/"
+    },
+    {
+      "title": "Cyber Week: AI had een aandeel in $77,5 mld aan verkopen, maar hoe groot is dat aandeel?",
+      "source": "PPC Land",
+      "url": "https://ppc.land/ai-had-a-hand-in-77-5bn-of-cyber-week-sales-how-big-a-hand/"
+    },
+    {
+      "title": "Elf advertentie- en techbedrijven boekten 89% van hun EU-winst in Ierland",
+      "source": "PPC Land",
+      "url": "https://ppc.land/eleven-ad-and-tech-groups-booked-89-of-eu-profit-in-ireland-germany-got-2/"
+    }
+  ],
+  "actions": [
+    "Controleer bij klanten met offline conversie-imports of de melding 'Fix IP Address Format' verschijnt en maak de IP-kolom schoon.",
+    "Controleer voor 11 januari of server-side GTM-containers het IP-adres naar Google-tags mogen sturen."
+  ]
+}
