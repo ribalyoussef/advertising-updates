@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-29",
+  "lead": {
+    "kicker": "Search · Google core update",
+    "title": "Uitgevers kunnen de decemberupdate van Google voor de Britse toezichthouder brengen",
+    "summary": [
+      "PPC Land schrijft op 29 december dat 50 verschillende uitgevers feedback bij Google kunnen indienen over de core update van december. Haalt de feedback dat aantal binnen 30 werkdagen nadat de wijziging in het Verenigd Koninkrijk van kracht is geworden, dan moet Google die binnen 15 werkdagen doorgeven aan de Britse mededingingsautoriteit CMA. De regel geldt sinds 17 december voor Google, dat in het VK een strategische marktpositie in zoeken heeft.",
+      "Het is niet zeker dat de update eronder valt. De uitrol begon op 2 december, vóór de regel van kracht werd, en was op 18 december afgerond. Volgens de berekening van PPC Land loopt het venster dan van 18 december tot 3 februari 2027; de notities van de CMA laten ook een lezing toe waarin al lopende updates buiten beschouwing blijven. Google noch de CMA heeft dit verduidelijkt."
+    ],
+    "why": "Voor adverteerders is dit geen directe actie, maar wel context: wie zijn organische verkeer na de update zag dalen, kan terugval in SEO deze weken niet automatisch aan eigen fouten toeschrijven. De volgende core update staat voor januari gepland; houd bij klanten met veel organisch verkeer de vergelijking met begin december vast.",
+    "sources": [
+      {"name": "PPC Land", "url": "https://ppc.land/50-publishers-could-put-googles-december-update-before-the-uk-regulator/"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Google pauzeert Shopping-advertenties in Italië sinds 16 december; nieuwe Shopping-opzet in de EER gepland voor januari",
+          "summary": "Google haalde op 16 december Merchant Shopping-, CSS Shopping- en lokale voorraadadvertenties in Italië offline, in reactie op een verzoek om een voorlopig verbod. Zoekadvertenties, YouTube Shopping en Display lopen door. Google noemt de aanvrager en de rechtbank niet en geeft geen herstartdatum; wel verwacht Google in januari 2027 een nieuwe versie van Shopping-advertenties in de EER, inclusief Italië. Zoekresultaten tonen geen nieuwere berichten dan 16 december, dus de huidige status is niet bevestigd.",
+          "impact": "middel",
+          "sources": [
+            {"name": "Search Engine Roundtable", "url": "https://seroundtable.com/google-shopping-ads-italy-removal-42672.html"},
+            {"name": "PPC Land", "url": "https://ppc.land/google-halts-italian-shopping-ads-over-a-court-case-it-hasnt-named/"}
+          ]
+        },
+        {
+          "title": "'Featured actions': Google toont contactbanner op je site na een klik in de Google-app",
+          "summary": "Volgens PPC News Feed (2 december, naar Search Engine Roundtable) toont Google bovenaan de website een banner met bijvoorbeeld 'Bel' of 'WhatsApp' als iemand via een Search-advertentie in de Google Search-app komt. Campagnes met een biedbare communicatieconversie die geen websitebellen via de Google-tag gebruiken, doen standaard mee; uitzetten kan in de accountinstellingen.",
+          "impact": "laag",
+          "sources": [
+            {"name": "PPC News Feed", "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-introduces-featured-actions/"}
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Google Ads-adverteerder krijgt Unicode-geitensymbool in kop ondanks beperkingen op speciale tekens", "source": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-unicode-42857.html"},
+    {"title": "Amazon DVA+: gemengde pacingprofielen in één campagne bevriezen het automatische budget", "source": "PPC Land", "url": "https://ppc.land/one-mismatched-setting-freezes-amazons-automatic-ad-budgets/"}
+  ],
+  "actions": [
+    "Check bij klanten die naar Italië adverteren met Shopping hoe de pauze uitpakt en plan alternatieven (Search, YouTube) tot de nieuwe Shopping-opzet in januari.",
+    "Leg organisch verkeer van begin december vast als referentie voor de komende core update in januari."
+  ]
+}
