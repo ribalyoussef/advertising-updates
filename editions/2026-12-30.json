@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-30",
+  "lead": {
+    "kicker": "Privacy · Tracking-rechtszaken",
+    "title": "Twee Amerikaanse class actions stellen dat advertentietags bleven draaien na een 'nee' op de cookiebanner",
+    "summary": [
+      "PPC Land meldt dat KEEN (zaak ingediend op 15 december in Oregon) en Naadam (22 december, Californië) worden aangeklaagd door bezoekers die zeggen dat de sites data bleven doorsturen naar advertentiepartijen nadat zij optionele cookies hadden geweigerd. Genoemd worden onder meer de Meta Pixel, Microsoft UET, Google Ads, de X-pixel en de MNTN-pixel. De advertentiepartijen zijn genoemd als ontvangers, niet als gedaagden.",
+      "Het gaat om beweringen in klachten; geen rechter heeft iets getoetst en de bedrijven hebben in de bron niet gereageerd. Los daarvan beschrijft PPC Land een derde zaak (Cho tegen Maxim, 17 december) waarin de Meta Pixel zou zijn gebruikt om videokijkgedrag van een nieuwsbriefabonnee te delen. Het Amerikaanse Hooggerechtshof oordeelde op 9 december unaniem dat een gratis nieuwsbriefabonnee onder de videoprivacywet kan vallen."
+    ],
+    "why": "De zaken zijn Amerikaans, maar het onderliggende punt geldt ook voor onze klanten onder de AVG: een cookiebanner regelt alleen de tags die er daadwerkelijk aan hangen. Test bij klanten met Meta Pixel, Google Ads-tag, UET en andere pixels of ze na een weigering echt niets meer versturen (Tag Assistant / netwerkverkeer).",
+    "sources": [
+      {"name": "PPC Land: Naadam en KEEN", "url": "https://ppc.land/naadam-and-keen-sued-for-tracking-shoppers-who-said-no-to-cookies/"},
+      {"name": "PPC Land: Maxim", "url": "https://ppc.land/a-maxim-reader-says-the-magazine-told-facebook-which-videos-he-watched/"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Privacy & regelgeving",
+      "items": [
+        {
+          "title": "Videoprivacyzaak tegen Maxim draait om de Meta Pixel en de Facebook-cookie 'c_user'",
+          "summary": "De klacht stelt dat maxim.com videotitels, pagina-adressen en een Facebook-ID doorstuurde aan Meta, en noemt ook Google, Snap en X als ontvangers. Of dat nummer een kijker identificeert, is volgens PPC Land juridisch omstreden; rechtbanken oordelen verschillend. De zaak is in een vroeg stadium.",
+          "impact": "laag",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/a-maxim-reader-says-the-magazine-told-facebook-which-videos-he-watched/"}]
+        },
+        {
+          "title": "Criteo-aandeelhouders keuren verhuizing naar Delaware goed",
+          "summary": "Volgens PPC Land stemden aandeelhouders op 29 december voor verplaatsing van de vestiging naar Delaware; afronding wordt verwacht op 1 januari 2027. Criteo noemt de bezwaren van een Nederlandse stichting over datadoorgifte ongegrond; een uitspraak was er op 29 december niet.",
+          "impact": "laag",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/"}]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Google's lijst met 60 grote momenten van 2026 noemt advertenties in geen enkele kop", "source": "PPC Land", "url": "https://ppc.land/google-lists-60-big-moments-of-2026-not-one-headline-mentions-ads/"},
+    {"title": "Zuid-Koreaanse toezichthouder: 56,8% kan neutraal AI-productadvies niet onderscheiden van betaald", "source": "PPC Land", "url": "https://ppc.land/"}
+  ],
+  "actions": [
+    "Test bij klanten met Meta Pixel, Google-tag en UET of tags na het weigeren van cookies echt stoppen met versturen."
+  ]
+}
