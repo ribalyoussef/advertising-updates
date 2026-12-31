@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-31",
+  "lead": {
+    "kicker": "Google Ads · Accountbeleid",
+    "title": "Google Ads pauzeert vanaf januari accounts met beperkte content zonder vereiste certificering",
+    "summary": [
+      "Volgens Search Engine Roundtable breidt Google het beleid voor het pauzeren van accounts uit. Dat gold tot nu toe alleen voor online gokken; het geldt straks voor alle 'restricted content and features'-beleidsregels waarvoor een certificering of verificatie nodig is. Handhaving start in januari 2027 en wordt in de weken daarna geleidelijk volledig ingevoerd.",
+      "Zo'n account blijft gepauzeerd tot de adverteerder de certificering voor dat specifieke beleid aanvraagt en krijgt. Advertenties aanpassen of verwijderen heft de pauze niet op. Een lijst met betrokken categorieën noemt de bron niet; die staat op de beleidspagina van Google."
+    ],
+    "why": "Bij klanten in gereguleerde categorieën (bijvoorbeeld gokken, financiële producten, gezondheid, alcohol) moet vóór januari duidelijk zijn of een certificering vereist is en of die rond is. Een gepauzeerd account betekent dat alle campagnes stilvallen, dus vraag certificeringen nu aan in plaats van na de pauze.",
+    "sources": [
+      {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html"},
+      {"name": "Google Ads Help: accountbeleid pauzeren", "url": "https://support.google.com/adspolicy/answer/19018884?hl=en"},
+      {"name": "Google Ads Help: restricted content", "url": "https://support.google.com/adspolicy/answer/6008942#res"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Automatisch bieden op advertentiegroepniveau wordt uitgerold",
+          "summary": "Een adverteerder zag in Google Ads de optie 'Automated' voor biedingen op advertentiegroepniveau; Search Engine Roundtable meldt dat het een uitrol is. Voor welke campagnetypes het geldt en of het in alle accounts staat, is niet bevestigd.",
+          "impact": "middel",
+          "sources": [{"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-automated-bidding-ad-group-level-42874.html"}]
+        },
+        {
+          "title": "AI-gekwalificeerde belleads duiken op in de Google Ads-interface",
+          "summary": "Een gebruiker deelde een screenshot van 'AI-qualified call leads'. De functie werd in april voor het eerst beschreven. Zichtbaarheid lijkt beperkt.",
+          "impact": "laag",
+          "sources": [{"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html"}]
+        },
+        {
+          "title": "Gemini kan al maanden koppelen met Google Ads; helpdocument is nu toegevoegd",
+          "summary": "Volgens Search Engine Roundtable kan Gemini sinds minstens oktober 2026 verbinden met Google Ads, en staat daar nu een helpdocument over. PPC Land rekent voor dat de koppeling zelf gratis is, maar dat het AI-model per gebruikte token factureert, naar schatting 0,14 tot 1,15 dollar per vraag (eigen berekening van PPC Land).",
+          "impact": "laag",
+          "sources": [
+            {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html"},
+            {"name": "PPC Land", "url": "https://ppc.land/connecting-ai-to-ad-accounts-is-free-the-meter-starts-after-that/"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Meta",
+      "items": [
+        {
+          "title": "Events Manager: optie 'Match more events to your customers' (beperkt beschikbaar)",
+          "summary": "Social Media Today meldt, op basis van Jon Loomer, dat Meta een bezoeker tot 90 dagen later kan koppelen aan eerder opgegeven klantgegevens, ook bij events met weinig informatie zoals ViewContent. Dit werkt alleen in dezelfde browser en alleen als de gegevens nog in de cookie staan. Slechts een deel van de adverteerders ziet de optie.",
+          "impact": "middel",
+          "sources": [{"name": "Social Media Today", "url": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/"}]
+        }
+      ]
+    },
+    {
+      "name": "TikTok, LinkedIn & overig social",
+      "items": [
+        {
+          "title": "Snap schikt voor $337 mln en beperkt tienerfeeds tot 90 minuten per dag",
+          "summary": "Snap en 38 Amerikaanse openbaar aanklagers sluiten een voorgestelde schikking; rechtbanken moeten nog goedkeuren en Snap ontkent de beschuldigingen. De limieten gelden voor 13- tot 17-jarigen en gaan in vanaf 1 februari 2027 (dagelijkse limiet uiterlijk 1 augustus 2027). Chat, waar Snap advertenties verkoopt, blijft open; regels over advertentietargeting van tieners bevat de overeenkomst niet.",
+          "impact": "laag",
+          "sources": [{"name": "PPC Land", "url": "https://ppc.land/snap-agrees-to-pay-337m-and-cap-teen-feeds-at-90-minutes-chat-stays-open/"}]
+        }
+      ]
+    },
+    {
+      "name": "Nederland",
+      "items": [
+        {
+          "title": "Rechter verbiedt verkoop van Meta-bril in Nederland",
+          "summary": "Adformatie meldt (24 december, achter betaalmuur) dat een rechter de verkoop van de Meta-bril in Nederland verbiedt vanwege mogelijke inbreuk op de persoonlijke levenssfeer. Details konden we niet inzien.",
+          "impact": "laag",
+          "sources": [{"name": "Adformatie", "url": "https://www.adformatie.nl/tech/artificial-intelligence/rechter-verbiedt-verkoop-meta-bril-in-nederland"}]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Meta Muse deelt samenvattingen van interesses en winkelgedrag met advertentiesystemen (volgens Axios)", "source": "Social Media Today", "url": "https://www.socialmediatoday.com/news/meta-will-scan-muse-interactions-for-ad-targeting-data/886651/"},
+    {"title": "Florida klaagt YouTube aan wegens accounts van kinderen onder 14", "source": "PPC Land", "url": "https://ppc.land/florida-sues-youtube-for-up-to-50-000-per-underage-account-holder/"},
+    {"title": "Met ChatGPT for Marketing schuift OpenAI op richting het werk van bureaus", "source": "Adformatie", "url": "https://www.adformatie.nl/tech/martech/met-chatgpt-for-marketing-schuift-openai-op-richting-bureau"}
+  ],
+  "actions": [
+    "Inventariseer klanten met restricted content (gokken, financieel, gezondheid, alcohol e.d.) en controleer of de benodigde Google Ads-certificering is aangevraagd of goedgekeurd vóór januari.",
+    "Kijk in Events Manager van klanten of 'Match more events to your customers' beschikbaar is en beoordeel dit met de privacyafspraken per klant."
+  ]
+}
