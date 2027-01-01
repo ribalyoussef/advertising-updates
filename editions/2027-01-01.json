@@ -1,0 +1,74 @@
+{
+  "date": "2027-01-01",
+  "lead": {
+    "kicker": "Google Ads · Beleid",
+    "title": "Google verduidelijkt in januari het gezondheids- en medicijnbeleid: wat vraagt certificering, wat niet",
+    "summary": [
+      "Google past in januari 2027 het beleid voor gezondheid en medicijnen aan. Volgens Search Engine Roundtable (14 december) is dat vooral een verduidelijking: de pagina 'Prescription Drug Services' gaat vermelden dat het beleid de verkoop van vrij verkrijgbare (OTC) medicijnen niet dekt, en de pagina's voor farmaceutische fabrikanten en 'restricted drug terms' gaan preciezer aangeven welke content certificering vraagt. Landspecifieke regels worden daarop aangepast en herordend.",
+      "In Japan mogen gecertificeerde online apotheken en telemedicine-aanbieders na de update ook op zoekwoorden met receptplichtige medicijnen bieden. Een exacte ingangsdatum en de definitieve tekst zijn in de bronnen niet genoemd; de details staan pas op de officiële beleidspagina zodra die live is."
+    ],
+    "why": "Heeft een klant OTC-producten, supplementen of gezondheidsgerelateerde advertenties, controleer dan vóór de update welke certificering nodig is. Dit sluit aan op de uitgebreide accountpauzes voor ontbrekende certificering die in januari beginnen: een afgekeurde advertentie kan dan een gepauzeerd account worden.",
+    "sources": [
+      {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-updates-healthcare-policy-42760.html"},
+      {"name": "Search Engine Land", "url": "https://searchengineland.com/google-ads-to-update-healthcare-and-medicines-advertising-policy-in-january-2027-504395"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Google Ads",
+      "items": [
+        {
+          "title": "Lead form assets: helpdocumentatie noemt nu minimale bestedingen",
+          "summary": "Google heeft de documentatie uitgebreid. Voor het 'creative'-formaat moet een account meer dan $1.000 op accountniveau of meer dan $15.000 over alle accounts hebben uitgegeven, de adverteerder moet geverifieerd zijn en alleen responsive search ads kunnen lead forms tonen. De campagne moet ook het doel 'Submit lead form (Google hosted)' bevatten.",
+          "impact": "middel",
+          "sources": [
+            {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html"}
+          ]
+        },
+        {
+          "title": "Label 'Not a government website' verschijnt nu in live zoekadvertenties",
+          "summary": "Search-advertenties voor overheidsdocumenten en -diensten krijgen automatisch deze melding met een waarschuwingsdriehoek, tenzij de adverteerder gecertificeerd is als overheidsaanbieder. Het beleid is al aangekondigd; nieuw is dat het label nu in de praktijk is gezien. Let op: de bron noemt september als aankondiging, maar de geciteerde Google-tekst geeft 22 oktober 2025.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-not-a-government-website-label-42865.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Search & AI",
+      "items": [
+        {
+          "title": "AI Mode test locatielabels op productafbeeldingen in gesponsorde resultaten",
+          "summary": "Google test in AI Mode locatielabels bij productafbeeldingen in gesponsorde resultaten. In gewone zoekresultaten staan die al, inclusief de afstand tot de winkel. Het is een test; een uitrol is niet aangekondigd.",
+          "impact": "laag",
+          "sources": [
+            {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nederland",
+      "items": [
+        {
+          "title": "Nieuwe Shopping-carrousel in de EU: vergelijkingssites dingen naar de topplek",
+          "summary": "Google toont in de EU een Shopping-carrousel waarin prijsvergelijkers (CSS'en) om de bovenste positie concurreren. In een voorbeeld stond Google zelf bovenaan, gelabeld 'Google with participating sites'. Het is gezien door één gebruiker; de omvang van de uitrol is niet bevestigd. Dit past bij de eerder gemelde nieuwe Shopping-opzet in de EER voor januari.",
+          "impact": "middel",
+          "sources": [
+            {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-shopping-participating-sites-42850.html"}
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Google zegt dat de laatste kwartaalupdates van Search Console AI-klikken en gegroepeerde AI-zoekopdrachten meetbaar maken", "source": "PPC Land", "url": "https://ppc.land/google-ends-2026-with-more-ai-search-data-the-queries-stay-hidden/"},
+    {"title": "Google's Commerce Audiences-beleid wordt op 18 januari een aparte regel", "source": "PPC Land", "url": "https://ppc.land/googles-retailer-audiences-come-with-a-leash-from-january-18/"},
+    {"title": "Rankings van LinkedIn-bedrijfspagina's dalen na de Google-updates van november en december", "source": "Search Engine Roundtable", "url": "https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html"}
+  ],
+  "actions": [
+    "Controleer bij klanten met OTC-, supplementen- of gezondheidsadvertenties welke certificering nodig is voordat het beleid in januari wordt bijgewerkt.",
+    "Check of lead form assets bij klanten aan de spend- en verificatievoorwaarden voldoen voordat je ze inplant."
+  ]
+}
