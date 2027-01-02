@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-02",
+  "lead": {
+    "kicker": "Privacy & regelgeving · Californië",
+    "title": "Californië: sinds 1 januari moeten browsers een opt-outsignaal kunnen versturen, en sites moeten dat signaal respecteren",
+    "summary": [
+      "Sinds 1 januari 2027 mogen bedrijven in Californië geen browser meer ontwikkelen of onderhouden zonder een instelling waarmee gebruikers een opt-outvoorkeur naar websites sturen (AB 566, de 'Opt Me Out Act'). Volgens PPC Land blijven websites zelf verantwoordelijk als ze het signaal negeren. Mobiele besturingssystemen en in-app webviews vallen buiten de wet.",
+      "Daarbovenop stelde de Californische privacytoezichthouder CalPrivacy op 4 december voor om Global Privacy Control als geldig signaal te benoemen en te eisen dat bedrijven het signaal controleren vóór ze advertentiecookies plaatsen. Schriftelijke reacties en de hoorzitting zijn op 20 januari 2027. Recente boetes (o.a. FedEx en Hertz in november) gingen over genegeerde opt-outsignalen. Let op: dit betreft Amerikaanse wetgeving; de bronnen zijn secundair (PPC Land) en verwijzen naar de aankondiging van de toezichthouder."
+    ],
+    "why": "Voor klanten met Amerikaanse (Californische) bezoekers: controleer of de consent- of tagmanager Global Privacy Control uitleest en advertentietags blokkeert. Voor EU-klanten verandert er niets, maar het laat zien welke kant meting en targeting opgaan.",
+    "sources": [
+      {"name": "PPC Land", "url": "https://ppc.land/california-forces-browsers-to-add-a-privacy-opt-out-switch-from-january-2027/"}
+    ]
+  },
+  "sections": [
+    {
+      "name": "Meta",
+      "items": [
+        {
+          "title": "Meta plant in januari 2027 opnieuw een herinnering voor EU-gebruikers bij de keuze voor 'minder gepersonaliseerde advertenties'",
+          "summary": "Volgens Meta's DMA-rapport van maart 2026 krijgen EU-gebruikers die op de keuzeschermen doorklikten zonder te kiezen, in januari 2027 een nieuwe herinnering. Meta zegt dat de minder gepersonaliseerde variant 90% minder data gebruikt. Het effect op bereik en targeting in de EU kan merkbaar worden als meer mensen voor die optie kiezen; cijfers daarover zijn niet gepubliceerd.",
+          "impact": "laag",
+          "sources": [
+            {"name": "PPC Land", "url": "https://ppc.land/metas-2026-dma-report-reveals-whatsapp-ads-a-eu200m-fine-and-a-defiant-stance-on-personalized-advertising/"}
+          ]
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {"title": "Google voert uitgebreide accountpauzes voor ontbrekende certificering in vanaf januari (eerder gemeld, bron bevestigt dat bewerken of verwijderen van advertenties een pauze niet opheft)", "source": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html"}
+  ],
+  "actions": [
+    "Controleer bij klanten met Amerikaanse bezoekers of Global Privacy Control wordt gerespecteerd in de consent-setup.",
+    "Controleer bij klanten met gereguleerde advertenties (gezondheid, financieel, gokken) of certificeringen op orde zijn voordat Google accounts pauzeert."
+  ]
+}
